@@ -16,7 +16,7 @@ async function run(){
   const tag='binary-'+version;let release;
   const existing=(await request(api+'/releases?per_page=100')).find(item=>item.tag_name===tag);
   if(existing)release=existing;else{
-    release=await request(api+'/releases',{method:'POST',body:JSON.stringify({tag_name:tag,target_commitish:'main',name:'Bloxdy Client '+version,draft:true,body:['Windows x64 binary distribution.',...log.fixed.filter(item=>item.version===version).flatMap(item=>[item.title,...item.items]),...log.added.filter(item=>item.version===version).flatMap(item=>[item.title,...item.items]),'CPU/DOM/package checks passed. In-game appearance and input still need user verification.','Use the Update EXE below. GitHub-generated source archives represent the repository baseline, not the local source snapshot used for this binary.'].join('\n\n')}),headers:{'Content-Type':'application/json'}});
+    release=await request(api+'/releases',{method:'POST',body:JSON.stringify({tag_name:tag,target_commitish:'main',name:'Bloxdy Client '+version,draft:true,body:['Windows x64 binary distribution.',...log.fixed.filter(item=>item.version===version).flatMap(item=>[item.title,...item.items]),...log.added.filter(item=>item.version===version).flatMap(item=>[item.title,...item.items]),'Use the Update EXE below. GitHub-generated source archives represent the repository baseline, not the local source snapshot used for this binary.'].join('\n\n')}),headers:{'Content-Type':'application/json'}});
   }
   const upload=release.upload_url.replace(/\{.*$/,'');
   for(const name of [log.release.file,'SHA256SUMS.txt']){

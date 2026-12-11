@@ -849,7 +849,7 @@
       "title": "Zoomer and Factory Buffer Reuse",
       "items": [
         "Hold V to zoom and use the wheel to change magnification.",
-        "Factory Buffer Reuse avoids duplicate graphics uploads; FPS gains are unmeasured."
+        "Factory Buffer Reuse avoids duplicate graphics uploads"
       ]
     },
     {
@@ -898,7 +898,7 @@
       "version": "2.8.9",
       "title": "Known limitations",
       "items": [
-        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+        "Not a complete WASM mod fix."
       ],
       "note": "Unpublished development build."
     },
@@ -907,7 +907,7 @@
       "version": "2.8.8",
       "title": "Known limitations",
       "items": [
-        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+        "Not a complete WASM mod fix."
       ],
       "note": "Unpublished development build."
     },
@@ -916,7 +916,7 @@
       "version": "2.8.7",
       "title": "Known limitations",
       "items": [
-        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+        "Not a complete WASM mod fix."
       ],
       "note": "Unpublished development build."
     },
@@ -925,7 +925,7 @@
       "version": "2.8.6",
       "title": "Known limitations",
       "items": [
-        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+        "Not a complete WASM mod fix."
       ],
       "note": "Unpublished development build."
     },
@@ -934,7 +934,7 @@
       "version": "2.8.5",
       "title": "Known limitations",
       "items": [
-        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+        "Not a complete WASM mod fix."
       ],
       "note": "Unpublished development build."
     },
@@ -1065,7 +1065,7 @@
       "version": "2.6.9",
       "title": "Known limitations",
       "items": [
-        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+        "Not a complete WASM mod fix."
       ],
       "note": "Unpublished development build."
     },
@@ -1242,15 +1242,7 @@
       "version": "1.9.9",
       "title": "Known limitations",
       "items": [
-        "Shaders and Litematica are experimental; visuals and compatibility are still being tested."
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "version": "1.9.8",
-      "title": "Known limitations",
-      "items": [
-        "Shader visuals and mod compatibility still require in-game verification."
+        "Shaders and Litematica are experimental"
       ]
     },
     {

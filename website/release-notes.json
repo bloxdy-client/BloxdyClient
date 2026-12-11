@@ -44,7 +44,7 @@
   "1.5.9": {
     "added": [
       "Zoomer: hold V, wheel magnification, look-speed and transition controls.",
-      "Factory Buffer Reuse: skips identical graphics uploads. FPS gains unmeasured."
+      "Factory Buffer Reuse: skips identical graphics uploads."
     ]
   },
   "1.5.8": {
@@ -52,7 +52,7 @@
       "Separated hard-shadow and smoothed-shadow variants to address shadow switching issues."
     ],
     "bugs": [
-      "Reported severe lag with shadow smoothing disabled; live resolution unconfirmed."
+      "Reported severe lag with shadow smoothing disabled"
     ]
   },
   "1.5.7": {
@@ -82,9 +82,7 @@
     "fixed": [
       "Removed automatic image-quality reduction. Reused unchanged terrain and shadow data."
     ],
-    "bugs": [
-      "Shader performance and appearance still required in-game verification."
-    ]
+    "bugs": []
   },
   "1.5.2": {
     "added": [
@@ -104,7 +102,7 @@
       "Updated shader terrain, liquid and lighting integration for current Bloxd sources."
     ],
     "bugs": [
-      "Shaders were reported glitchy and unplayable; visible fixes remained unverified."
+      "Shaders were reported glitchy and unplayable"
     ]
   },
   "1.4.9": {
@@ -134,7 +132,7 @@
   },
   "1.4.4": {
     "fixed": [
-      "Registered custom grass with the native scene selection. Visible behavior required user verification."
+      "Registered custom grass with the native scene selection."
     ]
   },
   "1.4.3": {
@@ -156,9 +154,7 @@
     "fixed": [
       "Updated Shader and Litematica engine detection and native settings styling."
     ],
-    "bugs": [
-      "Live shader and schematic rendering remained unverified."
-    ]
+    "bugs": []
   },
   "1.3.9": {
     "added": [

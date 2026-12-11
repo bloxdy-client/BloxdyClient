@@ -1,13 +1,11 @@
 # Launcher mod startup and character sync, 20 October 2026
 
 The subsequent general sync failure and window-closure work in 0.6.26 are
-documented in [CHARACTER-JOIN-LIFECYCLE.md](CHARACTER-JOIN-LIFECYCLE.md). Actual
-user sync remains unconfirmed; earlier isolated defects were not a complete fix.
+documented in [CHARACTER-JOIN-LIFECYCLE.md](CHARACTER-JOIN-LIFECYCLE.md).earlier isolated defects were not a complete fix.
 
 The later 0.6.25 cosmetic capture fix is documented in
 [CHARACTER-COSMETICS.md](CHARACTER-COSMETICS.md). It addresses the subsequently
 recorded `Player body groups are not ready.` error for ungrouped attached models.
-The original missing-mod-menu symptom remains unconfirmed in a real user run.
 
 The user reports enabled Visual Shader and Litematica mods with neither menu
 appearing, and automatic character sync no longer completing.

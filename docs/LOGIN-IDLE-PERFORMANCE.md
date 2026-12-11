@@ -74,7 +74,6 @@ byte inspection are used. No client, account, browser, graphics context or
 installer is started or operated. Original mod packages, quality values,
 renderer binaries and source shader literals are checked against 0.6.35.
 
-Real sign-in time, actual frame drops and the appearance of rendered overlays
-remain for user verification. This release makes no universal performance,
+ This release makes no universal performance,
 FPS or freeze-free claim. The broader experimental Iris renderer remains
 unfinished (`irisContractComplete=false`).

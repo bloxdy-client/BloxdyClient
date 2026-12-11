@@ -779,4 +779,3 @@ Ohne Appstart erlaubt:
 **Nicht durch den Agenten ausführen:** npm start, Start*.cmd/ps1, Electron, native Vorschau, `npm test`, `npm run test:bridge`, grafische CTest-Prüfungen, Installer. Die npm-test-Auswahl ist gemäß altem AGENTS.md nicht pauschal als sicher anzunehmen.
 
 Quellcodeübernahme, Pfadanpassungen und die vereinbarten UI-Fixes sind im neuen Projekt erledigt. Bei nächster Arbeit dieses Dokument und AGENTS.md lesen. Keine privaten Sessiondaten importieren; echte visuelle/Spieltests führt ausschließlich der Nutzer aus.
-

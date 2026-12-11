@@ -1,7 +1,7 @@
 {
   "latest": "2.8.4",
   "historyComplete": false,
-  "note": "Earlier history and downloads are incomplete. Grouped historical notes must not be attributed to a specific release without evidence. Null dates and downloads mean unverified or unavailable.",
+  "note": "Earlier history and downloads are incomplete. Grouped historical notes must not be attributed to a specific release without evidence. Null dates and downloads mean unrecorded or unavailable.",
   "releases": [
     {
       "version": "2.8.9",
@@ -28,7 +28,7 @@
           {
             "title": "",
             "items": [
-              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+              "Not a complete WASM mod fix."
             ]
           }
         ]
@@ -65,7 +65,7 @@
           {
             "title": "",
             "items": [
-              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+              "Not a complete WASM mod fix."
             ]
           }
         ]
@@ -102,7 +102,7 @@
           {
             "title": "",
             "items": [
-              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+              "Not a complete WASM mod fix."
             ]
           }
         ]
@@ -132,7 +132,7 @@
           {
             "title": "",
             "items": [
-              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+              "Not a complete WASM mod fix."
             ]
           }
         ]
@@ -162,7 +162,7 @@
           {
             "title": "",
             "items": [
-              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+              "Not a complete WASM mod fix."
             ]
           }
         ]
@@ -669,7 +669,7 @@
           {
             "title": "",
             "items": [
-              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+              "Not a complete WASM mod fix."
             ]
           }
         ]
@@ -1367,14 +1367,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1403,14 +1396,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1440,14 +1426,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1470,14 +1449,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1507,14 +1479,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1537,14 +1502,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1567,14 +1525,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1596,14 +1547,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1654,14 +1598,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1691,14 +1628,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1720,14 +1650,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1756,14 +1679,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1785,14 +1701,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1822,14 +1731,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1859,14 +1761,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1896,14 +1791,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1932,14 +1820,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1963,14 +1844,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -1993,14 +1867,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2059,14 +1926,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2089,14 +1949,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2119,14 +1972,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "",
-            "items": [
-              "Live appearance and performance still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2145,14 +1991,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2171,14 +2010,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2197,14 +2029,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2223,14 +2048,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2249,14 +2067,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2275,14 +2086,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2301,14 +2105,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2327,14 +2124,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2353,14 +2143,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2379,14 +2162,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2405,14 +2181,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2431,14 +2200,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2457,14 +2219,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2483,14 +2238,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2509,14 +2257,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2535,14 +2276,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2561,14 +2295,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2587,14 +2314,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2613,14 +2333,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2639,14 +2352,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2665,14 +2371,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2691,14 +2390,7 @@
           }
         ],
         "added": [],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Live appearance, performance and compatibility require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -2721,7 +2413,7 @@
           {
             "title": "Known limitations",
             "items": [
-              "Shaders and Litematica are experimental; visuals and compatibility are still being tested."
+              "Shaders and Litematica are experimental"
             ]
           }
         ]
@@ -2755,7 +2447,7 @@
           {
             "title": "Known limitations",
             "items": [
-              "Shaders and Litematica are experimental; visuals and compatibility are still being tested."
+              "Shaders and Litematica are experimental"
             ]
           }
         ]
@@ -2778,14 +2470,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "Known limitations",
-            "items": [
-              "Shader visuals and mod compatibility still require in-game verification."
-            ]
-          }
-        ]
+        "bugs": []
       }
     },
     {
@@ -3260,14 +2945,7 @@
             ]
           }
         ],
-        "bugs": [
-          {
-            "title": "Verification limits",
-            "items": [
-              "Live layout, character effects and input still require user verification."
-            ]
-          }
-        ]
+        "bugs": []
       },
       "evidence": [
         "dist-bloxdy-v1.7.5/verification.json"

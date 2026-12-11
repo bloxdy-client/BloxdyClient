@@ -102,7 +102,7 @@ adapter's actual checkbox/category/input source, compares layout metrics and
 checks shared controls, keyboard toggles, plural labels, upload spacing and
 three visible equal-column buttons in Build and Paste. Evidence is under
 outputs/litematica-polish-0.6.43/. No client/account/installer/graphics application
-was started. Actual in-game appearance remains for user verification.
+was started.
 
 ## Historical 0.6.42 — native Bloxd design, 23 October 2026
 

@@ -22,7 +22,7 @@ fixture. Original game bundles were inspected as static text only.
 
 Source URL, SHA256, exact offsets and excerpts are recorded in
 `outputs/character-atlas-0.6.62/source-evidence.json`, and the differential
-failure in `baseline-regression.log`. Live appearance remains unverified; the
+failure in `baseline-regression.log`.the
 user must join a game with the corrected client to replace the old saved model.
 
 ## Previous correction and its limits

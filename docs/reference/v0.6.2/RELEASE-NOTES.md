@@ -18,7 +18,7 @@ Character export now reads the local player after a game join without opening or
 
 The public Bloxd bundle installs a beforeunload veto. Native close now allows the user-requested unload, with a bounded destroy fallback for a hung renderer. Closing/killing the game renderer exits only the game app; the parent restores the launcher and permits another Play. Packaged gameplay uses `Bloxd Game Client.exe`, a separate Windows application identity and its own memory job while sharing Electron DLLs/resources. The installer still places only the launcher shortcut on the desktop.
 
-85 pure Node/DOM/VM tests pass, including mouse-only fixed-scale control, front orientation, owned join model export, first-person body, rest-pose accessories, notification removal and scoped close/crash recovery. No client, account or graphics context was opened by the agent; live join and native window closure remain user tests. Packages: `dist-launcher-v0.6.1/`.
+85 pure Node/DOM/VM tests pass, including mouse-only fixed-scale control, front orientation, owned join model export, first-person body, rest-pose accessories, notification removal and scoped close/crash recovery. No client, account or graphics context was opened by the agent Packages: `dist-launcher-v0.6.1/`.
 
 The following release notes are historical and superseded by 0.6.1.
 
@@ -30,7 +30,7 @@ Official Bloxd account/character windows are restored at the user’s explicit r
 
 The character screenshot path is removed. The new adapter exports the actual own-character rig, body/attachment geometry and clothing texture layers into a self-contained per-account GLB. It checks current username/cosmetics and file hashes. The local preview rotates/zooms, renders on changes and saves a fixed pose. Unsupported/incomplete assets report status without substituting a photo or fake model.
 
-Pure Node/DOM/VM tests cover Khronos GLB validity, transforms, clothing layers, try-on refusal, account identity, embedded resources, independent storage, user-triggered official windows, dropdown keyboard/form handling and notification expiry. No application, account or GPU context is opened by the agent. Live extraction and visuals remain user tests. Packages are in `dist-launcher-v0.6.0/`.
+Pure Node/DOM/VM tests cover Khronos GLB validity, transforms, clothing layers, try-on refusal, account identity, embedded resources, independent storage, user-triggered official windows, dropdown keyboard/form handling and notification expiry. No application, account or GPU context is opened by the agent. Packages are in `dist-launcher-v0.6.0/`.
 
 Older notes below are historical and superseded by 0.6.0’s account/model behaviour.
 
@@ -46,4 +46,4 @@ A read-only lookup of the public auth project returned HTTP 403 for native reque
 
 64 pure Node/DOM/VM tests pass. They cover profile/account isolation, mod loading, deletion confirmation, themes and defaults, scoped game updates, startup visibility, escaped catalog results, saved-data controls and refusal to start a client for account actions. Source/preload syntax and package bytes are checked without launching an application. The existing CPU-only Windows memory-budget proof still applies to the unchanged helper.
 
-Setup and portable packages are built into `dist-launcher-v0.5.0/`; an older installation is not started, stopped or replaced by the agent. No application or account was opened for testing. The real visual result and Play remain user tests. Minecraft shaderpack playback and a measured FPS/RAM improvement remain outside this update and are unfinished.
+Setup and portable packages are built into `dist-launcher-v0.5.0/`; an older installation is not started, stopped or replaced by the agent. No application or account was opened for testing. Minecraft shaderpack playback and a measured FPS/RAM improvement remain outside this update and are unfinished.

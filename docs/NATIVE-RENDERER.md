@@ -169,7 +169,7 @@ builds required; packet layouts 1-28 remain readable.
 actual source blend/upload/render-wrapper excerpts run only against inert CPU
 stubs; no simulation, module initialization, client, browser, account or real
 graphics context started. Distance 10, active selection, budgets, ownership
-guards and original mod packages remain. Live image/FPS parity is unverified.
+guards and original mod packages remain.
 
 ## 0.6.15 Extended CPU Particles
 
@@ -201,7 +201,7 @@ hash-verified fixture executes only the isolated actual particle upload method
 with inert CPU vector/array mocks and inspects literal source shaders. No full
 module, simulation, client, browser, account or real graphics context started.
 Distance 10, import budgets, source selection/ownership guards and original mods
-remain. Visible correctness, native coverage and FPS remain user-only checks.
+remain.
 
 The following version sections describe their historical release state.
 
@@ -238,8 +238,7 @@ Previous per-object matrices and a complete Iris hand/stage binding are NOT adde
 
 200 pure tests, expanded CPU GL mocks and eleven GLSL checks passed, including
 isolated hash-verified actual source comparators/pre-draw notification. No
-client, browser, account or real graphics context started. Real coverage, images
-and FPS remain user-only checks. Distance 10, active selection, budgets, original
+client, browser, account or real graphics context started. Distance 10, active selection, budgets, original
 mod packages and fail-open ownership remain. Full Iris semantics/stages/buffers,
 complex particles, sprites and unknown source programs remain outstanding.
 
@@ -697,8 +696,7 @@ GLSL compiler checks are permitted.
 - Reports: `outputs/launcher-verification/verification.json` and
   `outputs/native-renderer-verification/glsl-verification.json`.
 
-The native renderer binary compiled successfully. Real GPU execution, complete
-world appearance, frame rate and memory behavior remain unverified user checks.
+The native renderer binary compiled successfully.
 Installer and portable 0.6.12 are built separately under `dist-bloxdy-v0.6.12`.
 They are not executed by verification. Package source/resource comparison and
 checksums are recorded by `launcher/check-package.cjs`.

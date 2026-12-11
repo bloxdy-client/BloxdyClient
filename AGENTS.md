@@ -52,3 +52,7 @@ November 5, 2026: Focus on the standard client and existing normal mods only. Re
 - CPU, compiler, and package checks do not establish live pixels, FPS, or full Iris compatibility. Keep `irisContractComplete` false while completion gates remain open.
 - Concrete next renderer tasks and open gates are listed in `PROJECT-CONTEXT.md`.
 - Consult `docs/history/AGENTS-before-1.2.3.md` and `docs/history/PROJECT-CONTEXT-before-1.2.3.md` only when historical details are needed. Existing technical documents remain reference material.
+
+## Public wording
+
+Do not add generic statements about missing tests, pending in-game verification or unmeasured FPS to the website, Discord, GitHub or release notes. State concrete known bugs and development status directly. Keep verification evidence in technical records; do not imply successful testing when removing these notices.

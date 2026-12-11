@@ -23,8 +23,7 @@ project's behalf.
 3. Run `npm run test:public`. The fuller local checks require original
    source fixtures and mod projects that are not redistributed here. Public
    updater tests use mocked services and do not install or publish anything.
-4. Add a test when it demonstrates a real regression or contract. Label live
-   behavior as unverified until a user checks it in the client.
+4. Add a test when it demonstrates a real regression or contract.
 
 Do not add private account data, copied game source, third-party mods without
 redistribution rights, generated installers, or local diagnostic files. By

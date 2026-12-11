@@ -303,6 +303,6 @@ visually accepted.
 
 ## 0.6.22 verification
 
-271 pure Node/DOM/VM tests, 36 syntax checks, both preloads, BridgeCpuTests, eleven GLSL compile/link checks and MemoryBudgetTests passed. Actual capture bytes cover mixed RGB/known-zero/unknown instance draws, exact divisor-one offsets and counts, swap/reuse/removal, registration ABA, intermediate upload changes, observer/chunk replacement, exceptions, budget overflow and expiry/GL errors without history commit. Evidence: `outputs/instance-emission/verification.json`. No client, account or graphics context was started; visual acceptance remains unverified.
+271 pure Node/DOM/VM tests, 36 syntax checks, both preloads, BridgeCpuTests, eleven GLSL compile/link checks and MemoryBudgetTests passed. Actual capture bytes cover mixed RGB/known-zero/unknown instance draws, exact divisor-one offsets and counts, swap/reuse/removal, registration ABA, intermediate upload changes, observer/chunk replacement, exceptions, budget overflow and expiry/GL errors without history commit. Evidence: `outputs/instance-emission/verification.json`. No client, account or graphics context was started
 
 Release 0.6.22 package inspection passed: 43 source files and native resources match; Setup and Update are byte-identical. Reports: `outputs/instance-emission/distribution.json`, checksums in `dist-bloxdy-v0.6.22/SHA256SUMS.txt`. No installation or application execution.

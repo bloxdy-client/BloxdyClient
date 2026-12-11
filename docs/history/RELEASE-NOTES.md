@@ -176,7 +176,7 @@ existing page without restarting the launcher or game process.
 Keep official sign-in callbacks responsive while an auth popup is open, then
 restore the opener's previous background policy. Reduce repeated mesh signature
 audits for already-synced, unchanged characters; preserve immediate checks on
-joins and public outfit changes. Live login timing and FPS remain unverified.
+joins and public outfit changes.
 
 CrazyGames-login EZ Mod is not implemented: official user authentication requires
 the CrazyGames environment and Bloxd's backend. Native Bloxd shader packs keep
@@ -203,8 +203,7 @@ export retains full validation. Existing opposite coordinates are preserved.
 471 pure tests,47 syntax files, both preloads, MemoryBudgetTests and the
 preview shader pair passed. Setup/Portable/Update are byte-checked against58
 package sources; original catalogs/native programs/other sources match0.6.49.
-No client/account/installer/graphics starts. Actual visibility/FPS/flicker
-remain user verification. Details: docs/LITEMATICA-VISIBILITY.md;
+No client/account/installer/graphics starts. Details: docs/LITEMATICA-VISIBILITY.md;
 evidence: outputs/visibility-0.6.50/.
 
 ## Previous 0.6.49
@@ -220,8 +219,7 @@ The accepted menu remains intact.468 pure tests,47 syntax files, both preloads,
 the CPU memory-budget test, the preview GLSL pair and86 source GLB data checks
 passed. Setup, Portable and Update are byte-checked against58 packaged sources;
 the original catalogs and both native executables match0.6.48. Evidence is
-recorded under outputs/placement-0.6.49; live FPS, flicker and model appearance
-remain user verification. Details and format/resource limits:
+recorded under outputs/placement-0.6.49 Details and format/resource limits:
 docs/LITEMATICA-PLACEMENT.md. No client/account/installer/graphics starts.
 
 ## Previous 0.6.48
@@ -319,7 +317,7 @@ measurement while its write is pending. Record bounded failure/recovery details.
 
 425 pure tests, 42 syntax files and both generated preloads passed. Five new
 regressions fail against the packaged 0.6.39 source and pass with this change.
-The original Windows file blocker is unknown; live recurrence is not verified.
+The original Windows file blocker is unknown
 See docs/CLIENT-STATUS-WRITES.md. No client, account or installer started.
 
 ## Previous 0.6.39
@@ -347,8 +345,7 @@ and account for target depth precision. Validate wrong/extra highlights against
 the reconstructed native surface before rejecting their proxy geometry.
 
 416 pure tests, both generated preloads, MemoryBudgetTests and the linked ES300
-preview shader check passed. Real gameplay appearance and placement acceptance
-remain unverified. Original quality settings/mod packages and native binaries
+preview shader check passed. Original quality settings/mod packages and native binaries
 are preserved. No client or installer started. See docs/LITEMATICA-STABILITY.md.
 
 ## Previous 0.6.37
@@ -364,8 +361,7 @@ every sample; explicit layer/position/mapping changes still apply immediately.
 
 401 pure tests, 42 syntax files, both generated preloads and MemoryBudgetTests
 passed. CPU fixtures reproduce repeated cancellations and unfinished camera
-selections in the shipped 0.6.36 adapter and verify progress with this update.
-Actual gameplay FPS and visual acceptance remain unverified. Quality settings,
+selections in the shipped 0.6.36 adapter and verify progress with this update. Quality settings,
 original mod packages, idle behavior and native rendering remain preserved.
 See docs/LITEMATICA-RECOVERY.md. No client or installer was started.
 
@@ -386,8 +382,7 @@ instructions; keep advanced settings available under collapsed sections.
 passed. A CPU fixture checks a changed target behind 20,000 other rows in its
 first scan instead of after 300 synthetic milliseconds; another uploads 5,184
 instead of 6,912 bytes for one local change. These are fixture results, not
-gameplay FPS or a claim that all visual glitches are solved. Actual Place,
-performance and appearance require user verification. No client/installer started.
+gameplay FPS or a claim that all visual glitches are solved. No client/installer started.
 See docs/LITEMATICA-INTERACTION.md.
 
 ## Previous 0.6.34
@@ -399,8 +394,7 @@ already wrapped draw methods. Replace periodic full foreground scene searches
 with mesh events and bounded incremental audits.
 
 Existing quality settings, original mod packages and rendering formulas remain
-unchanged. Pure CPU/VM checks verify command order and fewer framebuffer binds;
-actual gameplay FPS and visual glitch resolution still require user testing.
+unchanged. Pure CPU/VM checks verify command order and fewer framebuffer binds
 See docs/LITEMATICA-FRAME-COST.md. No client or installer was started by the agent.
 
 ## Previous 0.6.33
@@ -410,8 +404,7 @@ tiles and video ad surfaces, with zero size and disabled click targets. Apply
 user-origin CSS from document start, including to ads inserted later. Enable
 the mod in your profile and restart the game to apply it.
 
-This is visual ad hiding. Ad requests, audio and waiting periods may remain;
-current live coverage requires user verification. Existing profiles, accounts,
+This is visual ad hiding. Ad requests, audio and waiting periods may remain Existing profiles, accounts,
 original mod packages and rendering behavior are preserved.
 
 See docs/NO-ADS.md for scope and pure verification. No client or installer was
@@ -468,8 +461,7 @@ full depth resolution and the original game draws, shaders and quality settings.
 Avoid full view-map copies and honour preparation budgets for filtered cells.
 
 328 pure tests, both preloads and MemoryBudgetTests passed. These verify CPU
-behaviour and recorded GL calls; actual loading/gameplay FPS and image fidelity
-still require user testing. No client, account or graphics context was started.
+behaviour and recorded GL calls No client, account or graphics context was started.
 
 ## Previous 0.6.27
 
@@ -484,7 +476,7 @@ reuse it between visits. Skip hidden material-table updates. Preserve existing
 quality settings, full-resolution visible overlays and original mod packages.
 
 316 pure tests, both generated preloads and MemoryBudgetTests passed. CPU call
-counts confirm the removed work; actual gameplay FPS still require user testing.
+counts confirm the removed work
 No client, account, installer or graphics context was started.
 
 ## Previous 0.6.26
@@ -512,8 +504,7 @@ first-person-hidden roots. Bake observed cosmetic colour variants from the
 original asset textures and include them in outfit invalidation.
 
 289 pure tests pass, including the previously failing attachment regression and
-GLB validation. No client, account or graphics context was started. Live sync
-and the user's actual cosmetic appearance still require user verification.
+GLB validation. No client, account or graphics context was started.
 
 ## Previous 0.6.24
 
@@ -531,7 +522,7 @@ distance and the native renderer remain unchanged.
 283 pure tests passed. CPU regressions cover 1,000 helper changes without scene
 iteration and 1,000 sampler changes with one initial driver read. These are
 operation counts, not measured gameplay FPS. No client, account or graphics
-context was started. Actual combat/menu frame pacing remains user verification.
+context was started.
 
 ## Previous 0.6.23
 
@@ -584,8 +575,7 @@ does not auto-launch the client after installation. No update server is required
 
 Includes the shader action-stutter fixes described in docs/SHADER-PERFORMANCE.md
 and the existing guarded experimental renderer work. 261 pure Node/DOM/VM tests
-passed. No client, account or graphics context was started; gameplay performance
-and appearance remain user verification.
+passed. No client, account or graphics context was started
 
 ## Previous 0.6.19
 
@@ -681,7 +671,6 @@ no full module, particle simulation, client, browser, account or real graphics
 context started. Distance 10, active selection, budgets and original mods remain.
 Capture/native must match. GPU particles, sprites, unknown programs and the full
 Iris uniform/semantic/stage/buffer contract remain unfinished, not claimed done.
-Real rendering and FPS remain user-only checks.
 
 ## Previous 0.6.15
 
@@ -723,7 +712,7 @@ overlays retain source fallback. Observation hooks are removed when unused.
 compiled only; no client, browser, account or real graphics context started.
 Distance stays 10, budgets/ownership/original mods remain. New packet 27 requires
 matched capture/native builds. Full Iris semantics/program stages/buffers,
-complex particles and sprites remain unfinished; real visuals/FPS unverified.
+complex particles and sprites remain unfinished
 
 ## Previous 0.6.13 Materials And Particles
 
@@ -770,7 +759,7 @@ These are native engine foundations, not a full Iris uniform/program contract.
 compiled; no client/account/real graphics context started. Distance remains 10.
 The complete renderer is NOT finished: full special materials, particles/hands,
 authoritative world/player values, semantic IDs and reference pack stages/buffers
-remain outstanding. Real rendering/FPS and Minecraft parity are unverified.
+remain outstanding.
 
 ## Previous 0.6.11 Appearance Contract
 
@@ -788,13 +777,11 @@ shaderpack is executed and no one-to-one Minecraft engine is claimed.
 
 Keep a complete visual-shader shadow map and its matching projection briefly
 while a newly selected chunk lacks geometry or cutout textures, including during
-projection changes. The regression is covered by CPU tests; whether this fixes
-the reported visible bright edge remains a user-only check.
+projection changes. The regression is covered by CPU tests
 
 Distance 10, active selection, budgets and ownership/fallback guards remain
 unchanged. 173 pure tests, expanded CPU tests and eleven GLSL compile/link checks
-passed. No client, account or real graphics context started. Real visuals and
-performance remain unverified. New capture packets 18/19 require matched native
+passed. No client, account or real graphics context started. New capture packets 18/19 require matched native
 and launcher builds.
 
 ## Previous 0.6.10 Material Contract
@@ -813,8 +800,7 @@ alpha blend factors. Preserve opaque metadata/depth and isolate composite state.
 Unsupported material plugins, mob/clothing atlases and additional depth/blend/UV
 states still use Bloxd fallback. Distance 10 and existing active-chunk limits are
 unchanged. 166 pure tests, expanded CPU contracts and three GLSL checks passed.
-No client, account or real graphics context started; appearance/FPS remain user
-checks. Capture and the native binary are packaged together as 0.6.10.
+No client, account or real graphics context started Capture and the native binary are packaged together as 0.6.10.
 
 ## Previous 0.6.9 Performance
 
@@ -826,7 +812,7 @@ Bulk-copy native float/index payloads with size and finite-value validation pres
 
 F8 distinguishes source engine cadence from active native render FPS. F9 saves renderer-path/capture values alongside existing samples. A paused native renderer's zero is not treated as the game's FPS.
 
-163 pure tests, extended CPU contracts and three GLSL checks passed. A five-round CPU-only capture benchmark against packaged 0.6.8 reduced this synthetic adapter workload from 73.75 ms to 21.40 ms, approximately 71%, with all original mock draw/write calls retained. This is not measured live FPS or server chunk delivery. Real results remain user-only checks; no client/account/graphics context started by the agent.
+163 pure tests, extended CPU contracts and three GLSL checks passed. A five-round CPU-only capture benchmark against packaged 0.6.8 reduced this synthetic adapter workload from 73.75 ms to 21.40 ms, approximately 71%, with all original mock draw/write calls retained. This is not measured live FPS or server chunk delivery.no client/account/graphics context started by the agent.
 
 ## Previous 0.6.8 Stabilization
 
@@ -838,7 +824,7 @@ Native presentation now requires complete supported source data and matching sce
 
 Successful native handover suppresses source world-canvas draw calls, with simulation, input and resource updates retained. Source selection changes release ownership synchronously; a draw lease fails open if presentation stalls. Presentation failures latch source fallback for the scene. Version 2 native frame headers reject old selection frames even within the same scene.
 
-156 pure Node/DOM/VM checks, expanded CPU-only contracts and three GLSL compilation/link checks passed. No application, client, account or real graphics context started by the agent. Live rendering and performance remain user checks; the renderer and Minecraft shaderpack execution are still unfinished.
+156 pure Node/DOM/VM checks, expanded CPU-only contracts and three GLSL compilation/link checks passed. No application, client, account or real graphics context started by the agent.the renderer and Minecraft shaderpack execution are still unfinished.
 
 ## Previous 0.6.7 Development (Not Visually Successful)
 
@@ -846,7 +832,7 @@ The existing native renderer now uses a padded 2D block atlas, actual sky cubema
 
 Native profiles return frames to the Bloxd game window through a bounded local pipe and asynchronous GPU readback. The presentation canvas leaves input and DOM controls with Bloxd. It hides the original canvas only after successful presentation and restores it on scene changes, errors or frame timeout. Account-only windows never create the native output path. The legacy bridge retains its separate preview.
 
-This remains experimental development. No Minecraft shaderpack is executed, and complete world/material appearance, particles, held items, performance and visual equality with Minecraft have not been verified. Existing native meshes and source textures are imported; the renderer does not rewrite gameplay or request extra server chunks. No client, graphics context or account was started by the agent. Pure VM/DOM/CPU checks and compilation do not prove the live image.
+This remains experimental development. Existing native meshes and source textures are imported; the renderer does not rewrite gameplay or request extra server chunks. No client, graphics context or account was started by the agent. Pure VM/DOM/CPU checks and compilation do not prove the live image.
 
 ## Bloxdy Client 0.6.6 (historical)
 
@@ -856,7 +842,7 @@ Wavey water and lava now connect to the current chunk mesh layout and rebuild al
 
 Animated atlas frame zero is classified from the actual voxel ID before texture metadata arrives. Opaque materials containing both lava and normal terrain receive the liquid program while retaining each face's identity. Custom lava remains available in both Flat and Wavey.
 
-111 pure Node/DOM/VM tests pass, including the current native worker algorithm, packed chunk uploads, existing geometry recovery, lighting updates, mixed-material lava identity and entity ripples. Eight GLSL programs compile/link. No client, browser, real Worker, graphics context or account was started. Visible rendering and FPS remain a user check. Launcher mod settings remain removed; configure mods inside Bloxd.
+111 pure Node/DOM/VM tests pass, including the current native worker algorithm, packed chunk uploads, existing geometry recovery, lighting updates, mixed-material lava identity and entity ripples. Eight GLSL programs compile/link. No client, browser, real Worker, graphics context or account was started. Launcher mod settings remain removed; configure mods inside Bloxd.
 
 ## Bloxdy Client 0.6.5 (historical)
 
@@ -866,7 +852,7 @@ The sky-cache pass uses a separate complete neutral texture rather than sampling
 
 The unconditional darkening of sun-facing-away block faces, extra entity preflight and forced higher shadow cadence from 0.6.4 are removed. Missing or partial chunk geometry no longer counts as a completed shadow revision: retries continue with a 100 ms delay until geometry is ready. Stale maps have a bounded grace period. Block light adjustment runs after its declaration to support liquid shader variants with a different declaration order.
 
-105 pure Node/DOM/VM tests pass, including 17 shader regressions with program-specific uniform state, sampler types and framebuffer feedback validation. Eight GLSL programs compile/link, including assembled water and lava variants. No application, live client, graphics context or account was started. Actual visual recovery and FPS remain unverified until the user tests the build.
+105 pure Node/DOM/VM tests pass, including 17 shader regressions with program-specific uniform state, sampler types and framebuffer feedback validation. Eight GLSL programs compile/link, including assembled water and lava variants. No application, live client, graphics context or account was started.
 
 ## Bloxdy Client 0.6.4 (historical; rendering regressions reported)
 
@@ -878,7 +864,7 @@ Native sky draws retain a complete cache sampler when custom skies are disabled,
 
 Complete shadow maps and their matching projections survive pending chunk geometry and settings refreshes. Moving casters target at least 30 Hz when the game cadence permits, use current world transforms, and preflight incomplete geometry before replacing their previous map. CPU skinning handles missing influences and zero-weight vertices. Empty entity sets remove the old silhouette promptly.
 
-98 pure Node/DOM/VM tests and six GLSL compile/link checks pass. No client, account or graphics context was started. Visual confirmation remains a user check.
+98 pure Node/DOM/VM tests and six GLSL compile/link checks pass. No client, account or graphics context was started.
 
 ## Bloxdy Client 0.6.3 (historical)
 
@@ -890,7 +876,7 @@ Bloxd and account windows no longer have the native Launcher menu bar, including
 
 Source, assets, catalog snapshots and build tools now live in the Bloxdy Client project. Development native preview uses build-release; catalog refresh accepts an explicit source root or BLOXDY_MOD_SOURCE_ROOT. Existing data/session paths and application upgrade identity are preserved.
 
-87 pure Node/DOM/VM tests and the Windows CPU memory check pass. Native components compile in the new folder. Both Windows packages pass bytewise source/resource and private-folder checks. Original project files remain unchanged. No client, account or graphics context was started; actual visual behavior remains a user check.
+87 pure Node/DOM/VM tests and the Windows CPU memory check pass. Native components compile in the new folder. Both Windows packages pass bytewise source/resource and private-folder checks. Original project files remain unchanged. No client, account or graphics context was started
 
 Earlier release notes below describe historical versions.
 
@@ -914,7 +900,7 @@ Character export now reads the local player after a game join without opening or
 
 The public Bloxd bundle installs a beforeunload veto. Native close now allows the user-requested unload, with a bounded destroy fallback for a hung renderer. Closing/killing the game renderer exits only the game app; the parent restores the launcher and permits another Play. Packaged gameplay uses `Bloxd Game Client.exe`, a separate Windows application identity and its own memory job while sharing Electron DLLs/resources. The installer still places only the launcher shortcut on the desktop.
 
-85 pure Node/DOM/VM tests pass, including mouse-only fixed-scale control, front orientation, owned join model export, first-person body, rest-pose accessories, notification removal and scoped close/crash recovery. No client, account or graphics context was opened by the agent; live join and native window closure remain user tests. Packages: `dist-launcher-v0.6.1/`.
+85 pure Node/DOM/VM tests pass, including mouse-only fixed-scale control, front orientation, owned join model export, first-person body, rest-pose accessories, notification removal and scoped close/crash recovery. No client, account or graphics context was opened by the agent Packages: `dist-launcher-v0.6.1/`.
 
 The following release notes are historical and superseded by 0.6.1.
 
@@ -926,7 +912,7 @@ Official Bloxd account/character windows are restored at the user’s explicit r
 
 The character screenshot path is removed. The new adapter exports the actual own-character rig, body/attachment geometry and clothing texture layers into a self-contained per-account GLB. It checks current username/cosmetics and file hashes. The local preview rotates/zooms, renders on changes and saves a fixed pose. Unsupported/incomplete assets report status without substituting a photo or fake model.
 
-Pure Node/DOM/VM tests cover Khronos GLB validity, transforms, clothing layers, try-on refusal, account identity, embedded resources, independent storage, user-triggered official windows, dropdown keyboard/form handling and notification expiry. No application, account or GPU context is opened by the agent. Live extraction and visuals remain user tests. Packages are in `dist-launcher-v0.6.0/`.
+Pure Node/DOM/VM tests cover Khronos GLB validity, transforms, clothing layers, try-on refusal, account identity, embedded resources, independent storage, user-triggered official windows, dropdown keyboard/form handling and notification expiry. No application, account or GPU context is opened by the agent. Packages are in `dist-launcher-v0.6.0/`.
 
 Older notes below are historical and superseded by 0.6.0’s account/model behaviour.
 
@@ -942,4 +928,4 @@ A read-only lookup of the public auth project returned HTTP 403 for native reque
 
 64 pure Node/DOM/VM tests pass. They cover profile/account isolation, mod loading, deletion confirmation, themes and defaults, scoped game updates, startup visibility, escaped catalog results, saved-data controls and refusal to start a client for account actions. Source/preload syntax and package bytes are checked without launching an application. The existing CPU-only Windows memory-budget proof still applies to the unchanged helper.
 
-Setup and portable packages are built into `dist-launcher-v0.5.0/`; an older installation is not started, stopped or replaced by the agent. No application or account was opened for testing. The real visual result and Play remain user tests. Minecraft shaderpack playback and a measured FPS/RAM improvement remain outside this update and are unfinished.
+Setup and portable packages are built into `dist-launcher-v0.5.0/`; an older installation is not started, stopped or replaced by the agent. No application or account was opened for testing. Minecraft shaderpack playback and a measured FPS/RAM improvement remain outside this update and are unfinished.

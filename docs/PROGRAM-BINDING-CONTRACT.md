@@ -36,4 +36,3 @@ The existing compiler and source-map oracles still run. This is not a claim of
 runtime producers, GPU bindings, physical FBO installation, shaderpack activation
 or live image/FPS acceptance. The default renderer stays in place and
 `irisContractComplete=false`.
-

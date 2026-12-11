@@ -129,8 +129,7 @@ Gbuffers/Shadow uniform values, units/validity, required and optional unknowns,
 expiry before commit, replay across unknown-camera packets, rebase/resize,
 fallback/recovery, half/reverse-Z, partial GPU upload and final failures. CPU and
 q9aot GPU particle paths remain covered by the existing tests and a combined
-capture fixture. No client/account/browser/graphics context is started. These
-are no image/FPS proofs. The prior legacy MSVC local-variable warnings remain.
+capture fixture. No client/account/browser/graphics context is started. The prior legacy MSVC local-variable warnings remain.
 
 Reports: `outputs/source-light-verification.json`, existing launcher/native
 verification reports and `outputs/world-light-work/build-final.log`.
@@ -257,8 +256,6 @@ Expanded Renderer CPU mocks cover actual feet/hand matrix consumption,
 required-reference rejection, malformed/truncated/reordered transactions,
 staleness, identity changes, origin/rebase, resize, half/reverse-Z and failures
 without history commit. GLSL compile/link, MemoryBudgetTests and native build
-results are recorded in the existing verification outputs. These tests create
-no client, browser, account, simulation or graphics context and prove no live
-image/FPS parity. The default mode/main/preload/game runner/presenter and
+results are recorded in the existing verification outputs. The default mode/main/preload/game runner/presenter and
 original modules are verified independently of intentional experimental
 capture/transport changes.

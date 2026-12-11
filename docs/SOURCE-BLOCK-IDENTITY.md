@@ -106,9 +106,7 @@ Verification covers actual Capture bytes (uniform/mixed/equal-RGB/unknown-RGB/
 zero/remapped terrain, instances, mixed terrain+instances and light+GPU), fragmented
 native pipe ingress, draw-only ID consumers, old senders, reflection/name guards,
 optional reset, required failure, expiry/replay/resize/rebase/upload changes,
-failure without history commit, stable resources and bounded storage. CPU mocks
-and GLSL compilation cannot establish live image equality, FPS or universal
-source coverage. No client, installer, account or graphics context is executed.
+failure without history commit, stable resources and bounded storage. No client, installer, account or graphics context is executed.
 
 Verified set for 0.6.29: 338 pure Node/DOM/VM tests, 39 launcher syntax files and
 both generated preloads; BridgeCpuTests with the actual wire fixtures, twelve

@@ -24,13 +24,14 @@ the launcher. Update downloads pause while a game or account window is open.
 
 ## Features and current limits
 
+> **All mods currently do not work and are in development.**
+
 - Profiles keep selected mods, textures, and client settings together.
 - The launcher provides supported mod installation and settings per profile.
 - Built-in shaders use Bloxd's original WebGPU shadow pipeline, with separate
   block and entity switches, shadow strength, and visibility distance.
 - Sky, clouds, water, lava, fog, bloom, equipment lighting, and leaf motion
-  remain part of the shader controls. Shaders and Litematica are experimental;
-  visual correctness, compatibility, and real FPS still need in-game testing.
+  remain part of the shader controls.
 - Character preview uses the player's actual 3D model and textures after a
   player-initiated game join.
 - The standard client includes Zoomer, Grassify, No Ads, Factory Buffer Reuse,
@@ -38,9 +39,7 @@ the launcher. Update downloads pause while a game or account window is open.
 - Crash reports remain local until you explicitly submit one from the launcher.
 
 The separate experimental renderer sources are retained for future development;
-the standard launcher does not offer Minecraft/Iris renderer selection. Graphics,
-controls, and FPS need live testing by users; CPU and compiler checks cannot
-establish visual correctness or performance in a game session.
+the standard launcher does not offer Minecraft/Iris renderer selection.
 
 ## Repository map
 
@@ -103,8 +102,7 @@ inputs can be redistributed or replaced, this repository is a source and
 development reference rather than a reproducible installer build.
 
 The public CPU checks do not start the client or sign into a game account.
-Client visuals, input behavior, installation, and real automatic-update acceptance
-remain user-run checks. The delivered 2.2.3 package passed 970 local pure checks and a 392-file
+The delivered 2.2.3 package passed 970 local pure checks and a 392-file
 package comparison; this is separate from the reproducible public suite.
 The public client source snapshot has not been synchronized with that binary release.
 

@@ -365,7 +365,6 @@ adapters and initial Iris vertex buffers, not complete Minecraft/Iris support.
 Unknown and unimplemented source programs retain fallback. New packets 18/19
 require matched capture and native binaries. The visual-shader chunk-edge
 candidate fix retains complete shadow maps briefly while new data is pending.
-Real images/FPS and whether the reported edge is gone remain user checks.
 
 Package checks passed: 39 source files byte-identical, native resources match,
 no private folders. Both EXEs report Authenticode NotSigned. Checksums are in

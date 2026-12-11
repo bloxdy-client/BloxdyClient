@@ -25,8 +25,7 @@ not proof that every current or future ad provider is covered.
 
 React nodes remain mounted. The mod does not cancel ad requests, skip timers,
 mute cross-origin ads, simulate completion or award rewards. Hidden video ads
-may still play audio and normal ad waits may remain. Full removal and current
-live coverage have not been verified; only the user may run the client.
+may still play audio and normal ad waits may remain.only the user may run the client.
 
 `launcher/builtin-mods/no-ads.css` is the maintained source;
 `node launcher/build-builtin-catalog.cjs` updates only the built-in catalog

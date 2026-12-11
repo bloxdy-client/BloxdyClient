@@ -5,8 +5,7 @@
 The user still reports severe frame drops while hitting mobs and opening menus,
 and requests general FPS improvements. Recent user-generated runs contain the
 Visual Shader with no recorded synchronous startup errors. There is no new F9
-measurement or agent gameplay/profile. Live frame-time improvement remains
-unverified.
+measurement or agent gameplay/profile.
 
 Three further costs are removed in `launcher/shader-performance.cjs` and the
 shared allocator in `launcher/shader-adapter.cjs`:

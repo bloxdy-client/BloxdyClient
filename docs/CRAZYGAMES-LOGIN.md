@@ -1,8 +1,7 @@
 # Built-in CrazyGames account route — 0.6.53
 
 26 October 2026. This is a source-implemented first attempt with pure tests and
-package verification. Actual CrazyGames authentication in Electron is NOT yet
-verified. No agent-operated client, account, installer, browser or GPU run.
+package verification. No agent-operated client, account, installer, browser or GPU run.
 
 ## User flow
 

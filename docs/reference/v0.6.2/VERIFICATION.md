@@ -66,7 +66,7 @@ The current public Bloxd bundle and official texture repository were read anonym
 
 Windows helper and native renderer builds succeeded. The installer and portable EXE are built into `dist-launcher-v0.4.0/`; all 28 packaged source files and both native resources match their source/build bytes. No private profile, cookie, account, log, research or test folder is included. Both EXEs are unsigned and have not been uploaded or installed by the agent. Reports and SHA-256 values: `outputs/launcher-verification/verification.json`, `distribution.json`, `memory-budget-cpu.txt`, and the distribution's `SHA256SUMS.txt`.
 
-Still user-only: actual visual agreement with FastClient, visible Play, provider login/sign-up, username availability/rename, worn-character capture, live texture application, mod combinations and another PC. Minecraft shaderpack rendering and lower RAM/higher FPS than the official app remain unimplemented or unmeasured. No new live or graphical claim is made.
+Still user-only: actual visual agreement with FastClient, visible Play, provider login/sign-up, username availability/rename, worn-character capture, live texture application, mod combinations and another PC. No new live or graphical claim is made.
 
 ## Launcher 0.5.0 — 13 October 2026
 

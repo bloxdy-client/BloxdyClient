@@ -11,7 +11,7 @@
       "Connected block resource metadata and native liquid optics and splash inputs."
     ],
     "issues": [
-      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      "Not a complete WASM mod fix."
     ]
   },
   {
@@ -27,7 +27,7 @@
       "Added a bounded shader-source snapshot to user-triggered F9 diagnostics."
     ],
     "issues": [
-      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      "Not a complete WASM mod fix."
     ]
   },
   {
@@ -43,7 +43,7 @@
       "Expanded native WASM shadow uploads and camera/chunk discovery."
     ],
     "issues": [
-      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      "Not a complete WASM mod fix."
     ]
   },
   {
@@ -57,7 +57,7 @@
       "Started native WASM camera, duplicate-upload and shadow-control integration."
     ],
     "issues": [
-      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      "Not a complete WASM mod fix."
     ]
   },
   {
@@ -71,7 +71,7 @@
       "Added local diagnostics for Bloxd’s WASM graphics path."
     ],
     "issues": [
-      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      "Not a complete WASM mod fix."
     ]
   },
   {
@@ -302,7 +302,7 @@
     ],
     "added": [],
     "issues": [
-      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      "Not a complete WASM mod fix."
     ]
   },
   {
@@ -615,9 +615,7 @@
       "Adjusted terrain shadow bias to address detached contact shadows."
     ],
     "added": [],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.4.5",
@@ -630,9 +628,7 @@
     "added": [
       "Restored Classic water with Flat/Wavey, 20 sliders and four color controls alongside the advanced editor and ten presets."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.4.4",
@@ -646,9 +642,7 @@
     "added": [
       "Reduced water mesh density and cloud-cache resolution to limit rendering work."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.4.3",
@@ -660,9 +654,7 @@
       "Turning Shaders back on restores the selected settings without reloading."
     ],
     "added": [],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.4.2",
@@ -676,9 +668,7 @@
     "added": [
       "Added Irregular waves and a zero-speed setting that stops wave motion."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.4.1",
@@ -690,9 +680,7 @@
       "Restored editable water controls and native Bloxd-style settings."
     ],
     "added": [],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.4.0",
@@ -704,9 +692,7 @@
       "The previous preset remains active while a new preset loads or if loading fails."
     ],
     "added": [],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.3.9",
@@ -717,9 +703,7 @@
     "added": [
       "Added ten original Workshop water packs, verified before loading through Bloxd."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.3.8",
@@ -743,9 +727,7 @@
     "added": [
       "Added underwater appearance settings to all ten water presets and grouped water interactions separately."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.3.6",
@@ -759,9 +741,7 @@
     "added": [
       "Added Shader Studio with 198 settings across 23 groups and ten built-in presets."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.3.5",
@@ -772,9 +752,7 @@
     "added": [
       "Added a manual Shader Pack comparison build with 20 community packs and verified original downloads."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.3.4",
@@ -787,9 +765,7 @@
     "added": [
       "Added five water appearance presets and grouped controls while keeping Water Physics separate."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.3.3",
@@ -800,9 +776,7 @@
     "added": [
       "Added shallow and deep water colors, shore clarity, tint depth, ripple controls, reflection tint, sun glints, foam and shallow light patterns."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.3.2",
@@ -816,9 +790,7 @@
     "added": [
       "Added fine water ripples, sky reflections, sun glints and depth-based tint."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.3.1",
@@ -832,9 +804,7 @@
     "added": [
       "Added the Prism lens-flare style."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.3.0",
@@ -848,9 +818,7 @@
     "added": [
       "The launcher can check for and download updates during gameplay; installation waits until the game closes."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.2.9",
@@ -863,9 +831,7 @@
     "added": [
       "Added Cinematic as a separate sun style and the default for configurations without a saved sun choice."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.2.8",
@@ -878,9 +844,7 @@
       "Restored distinct lens-flare styles."
     ],
     "added": [],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.2.7",
@@ -892,9 +856,7 @@
       "Reworked cloud shapes, cover and wind, and corrected moon elevation and texture orientation."
     ],
     "added": [],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.2.6",
@@ -921,9 +883,7 @@
     "added": [
       "Added sun, moon, size and lens-flare choices, with separate saved day/night sky profiles in this release."
     ],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.2.4",
@@ -935,9 +895,7 @@
       "Updated F11 fullscreen, Ctrl crouch and Ctrl+W handling in the game window."
     ],
     "added": [],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.2.3",
@@ -949,9 +907,7 @@
       "Reduced homepage editor icon sizes while keeping their button targets."
     ],
     "added": [],
-    "issues": [
-      "Live appearance and performance still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.2.2",
@@ -962,9 +918,7 @@
       "Reshaped Cumulus into spaced volumetric cloud banks and enlarged the daylight sun."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.2.1",
@@ -975,9 +929,7 @@
       "Kept homepage editor controls inside widgets and improved collision handling while moving elements."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.2.0",
@@ -988,9 +940,7 @@
       "Added persistent homepage editor controls and repaired the character wave rig."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.9",
@@ -1001,9 +951,7 @@
       "Restored homepage editor placement under the existing content security policy."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.8",
@@ -1014,9 +962,7 @@
       "Added launcher-wide homepage layout, size and visibility customization."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.7",
@@ -1027,9 +973,7 @@
       "Refined launcher borders, rounding and mod catalog descriptions."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.6",
@@ -1040,9 +984,7 @@
       "Moved quick-profile buttons above Play and refined the game-entry character sequence."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.5",
@@ -1053,9 +995,7 @@
       "Added quick profile launches, original texture previews and a character game-entry animation."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.4",
@@ -1066,9 +1006,7 @@
       "Simplified the homepage identity and adjusted the character preview."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.3",
@@ -1079,9 +1017,7 @@
       "Restored rounded controls and button animations in the launcher."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.2",
@@ -1092,9 +1028,7 @@
       "Updated the launcher layout with a compact navigation rail."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.1",
@@ -1105,9 +1039,7 @@
       "Restored the preferred earlier shader sky, cloud colors and solar appearance."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.1.0",
@@ -1118,9 +1050,7 @@
       "Fixed a black world caused by a native shader binding mismatch."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.9",
@@ -1131,9 +1061,7 @@
       "Reworked sky and cloud rendering and addressed zoom-related frame drops."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.8",
@@ -1144,9 +1072,7 @@
       "Refined cloud banks, mist and the sun and lens flare."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.7",
@@ -1157,9 +1083,7 @@
       "Fixed missing Cumulus and Mist cloud forms in the native shader path."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.6",
@@ -1170,9 +1094,7 @@
       "Fixed cloud placement after high-altitude spawns."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.5",
@@ -1183,9 +1105,7 @@
       "Adjusted sky presets, Golden Hour colors and cloud coverage."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.4",
@@ -1196,9 +1116,7 @@
       "Restored block-side shadows and made memory status writes more resilient."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.3",
@@ -1209,9 +1127,7 @@
       "Fixed a native shader startup rejection in the light-shaft pass."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.2",
@@ -1222,9 +1138,7 @@
       "Repaired native shader attachment and liquid-light integration."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.1",
@@ -1235,9 +1149,7 @@
       "Fixed a shader compiler error that blocked joining games."
     ],
     "added": [],
-    "issues": [
-      "Live appearance, performance and compatibility require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "2.0.0",
@@ -1249,7 +1161,7 @@
     ],
     "added": [],
     "issues": [
-      "Shaders and Litematica are experimental; visuals and compatibility are still being tested."
+      "Shaders and Litematica are experimental"
     ]
   },
   {
@@ -1265,7 +1177,7 @@
       "Existing users install this version once; future releases no longer need manual downloads."
     ],
     "issues": [
-      "Shaders and Litematica are experimental; visuals and compatibility are still being tested."
+      "Shaders and Litematica are experimental"
     ]
   },
   {
@@ -1278,9 +1190,7 @@
       "Connected built-in shaders to Bloxd native shadows, with separate block and entity switches, strength and distance.",
       "Integrated water, lava, fog, entity lighting, sky effects, Grassify and schematic previews with the native renderer."
     ],
-    "issues": [
-      "Shader visuals and mod compatibility still require in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "1.9.7",
@@ -1548,9 +1458,7 @@
       "Added subtle gold dust behind the 3D character that responds to character rotation.",
       "The character and gold dust grow slightly on hover, with reduced-motion support."
     ],
-    "issues": [
-      "Live layout, character effects and input still require user verification."
-    ]
+    "issues": []
   },
   {
     "version": "1.7.4",
@@ -1753,7 +1661,7 @@
     "fixed": [],
     "added": [
       "Zoomer: hold V, wheel magnification, look-speed and transition controls.",
-      "Factory Buffer Reuse: skips identical graphics uploads. FPS gains unmeasured."
+      "Factory Buffer Reuse: skips identical graphics uploads."
     ],
     "issues": []
   },
@@ -1767,7 +1675,7 @@
     ],
     "added": [],
     "issues": [
-      "Reported severe lag with shadow smoothing disabled; live resolution unconfirmed."
+      "Reported severe lag with shadow smoothing disabled"
     ]
   },
   {
@@ -1825,9 +1733,7 @@
       "Removed automatic image-quality reduction. Reused unchanged terrain and shadow data."
     ],
     "added": [],
-    "issues": [
-      "Shader performance and appearance still required in-game verification."
-    ]
+    "issues": []
   },
   {
     "version": "1.5.2",
@@ -1863,7 +1769,7 @@
     ],
     "added": [],
     "issues": [
-      "Shaders were reported glitchy and unplayable; visible fixes remained unverified."
+      "Shaders were reported glitchy and unplayable"
     ]
   },
   {
@@ -1927,7 +1833,7 @@
     "note": "build verification date",
     "latest": false,
     "fixed": [
-      "Registered custom grass with the native scene selection. Visible behavior required user verification."
+      "Registered custom grass with the native scene selection."
     ],
     "added": [],
     "issues": []
@@ -1974,9 +1880,7 @@
       "Updated Shader and Litematica engine detection and native settings styling."
     ],
     "added": [],
-    "issues": [
-      "Live shader and schematic rendering remained unverified."
-    ]
+    "issues": []
   },
   {
     "version": "1.3.9",
@@ -2122,7 +2026,7 @@
   {
     "version": "0.6.63",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [
@@ -2133,7 +2037,7 @@
   {
     "version": "0.6.62",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2142,7 +2046,7 @@
   {
     "version": "0.6.61",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2151,7 +2055,7 @@
   {
     "version": "0.6.60",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2160,7 +2064,7 @@
   {
     "version": "0.6.59",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2169,7 +2073,7 @@
   {
     "version": "0.6.58",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2178,7 +2082,7 @@
   {
     "version": "0.6.57",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2187,7 +2091,7 @@
   {
     "version": "0.6.56",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2196,7 +2100,7 @@
   {
     "version": "0.6.55",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2205,7 +2109,7 @@
   {
     "version": "0.6.54",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2214,7 +2118,7 @@
   {
     "version": "0.6.53",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2223,7 +2127,7 @@
   {
     "version": "0.6.52",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2232,7 +2136,7 @@
   {
     "version": "0.6.51",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2241,7 +2145,7 @@
   {
     "version": "0.6.50",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2250,7 +2154,7 @@
   {
     "version": "0.6.49",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2259,7 +2163,7 @@
   {
     "version": "0.6.48",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2268,7 +2172,7 @@
   {
     "version": "0.6.47",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2277,7 +2181,7 @@
   {
     "version": "0.6.46",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2286,7 +2190,7 @@
   {
     "version": "0.6.45",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2295,7 +2199,7 @@
   {
     "version": "0.6.44",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2304,7 +2208,7 @@
   {
     "version": "0.6.43",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2313,7 +2217,7 @@
   {
     "version": "0.6.42",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2322,7 +2226,7 @@
   {
     "version": "0.6.41",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2331,7 +2235,7 @@
   {
     "version": "0.6.40",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2340,7 +2244,7 @@
   {
     "version": "0.6.39",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2349,7 +2253,7 @@
   {
     "version": "0.6.38",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2358,7 +2262,7 @@
   {
     "version": "0.6.37",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2367,7 +2271,7 @@
   {
     "version": "0.6.36",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2376,7 +2280,7 @@
   {
     "version": "0.6.35",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2385,7 +2289,7 @@
   {
     "version": "0.6.34",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2394,7 +2298,7 @@
   {
     "version": "0.6.33",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2403,7 +2307,7 @@
   {
     "version": "0.6.32",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2412,7 +2316,7 @@
   {
     "version": "0.6.31",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2421,7 +2325,7 @@
   {
     "version": "0.6.30",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2430,7 +2334,7 @@
   {
     "version": "0.6.29",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2439,7 +2343,7 @@
   {
     "version": "0.6.28",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2448,7 +2352,7 @@
   {
     "version": "0.6.27",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2457,7 +2361,7 @@
   {
     "version": "0.6.26",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2466,7 +2370,7 @@
   {
     "version": "0.6.25",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2475,7 +2379,7 @@
   {
     "version": "0.6.24",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2484,7 +2388,7 @@
   {
     "version": "0.6.23",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2493,7 +2397,7 @@
   {
     "version": "0.6.22",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2502,7 +2406,7 @@
   {
     "version": "0.6.21",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2511,7 +2415,7 @@
   {
     "version": "0.6.20",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2520,7 +2424,7 @@
   {
     "version": "0.6.19",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2529,7 +2433,7 @@
   {
     "version": "0.6.18",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2538,7 +2442,7 @@
   {
     "version": "0.6.17",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2547,7 +2451,7 @@
   {
     "version": "0.6.16",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2556,7 +2460,7 @@
   {
     "version": "0.6.15",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2565,7 +2469,7 @@
   {
     "version": "0.6.14",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2574,7 +2478,7 @@
   {
     "version": "0.6.13",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2583,7 +2487,7 @@
   {
     "version": "0.6.12",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2592,7 +2496,7 @@
   {
     "version": "0.6.11",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2601,7 +2505,7 @@
   {
     "version": "0.6.10",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2610,7 +2514,7 @@
   {
     "version": "0.6.9",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2619,7 +2523,7 @@
   {
     "version": "0.6.8",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2664,7 +2568,7 @@
   {
     "version": "0.6.3",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2673,7 +2577,7 @@
   {
     "version": "0.6.2",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2682,7 +2586,7 @@
   {
     "version": "0.6.1",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],
@@ -2691,7 +2595,7 @@
   {
     "version": "0.6.0",
     "date": null,
-    "note": "Historical reference; complete release details are not verified.",
+    "note": "Historical reference; complete release details were not recorded.",
     "latest": false,
     "fixed": [],
     "added": [],

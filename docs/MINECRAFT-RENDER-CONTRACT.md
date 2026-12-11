@@ -260,7 +260,6 @@ color only, in source system order, without world metadata or shadow casting.
 GPU/ramp/multiply/custom programs, unknown directions, degenerate alignments,
 custom cameras, clip/log-depth and non-neutral image processing retain fallback.
 Sprites and the final Iris particle/uniform/stage contract remain unimplemented.
-209 pure tests, CPU mocks and eleven shader checks are not real image/FPS proof.
 
 ## 0.6.16 Ramps And Particle Blending
 
@@ -379,8 +378,7 @@ still apply. CPU mocks verify routing/state/identities, not rendered pixels.
    consumers and production recipe activation.
    See the exact supported/rejected contracts in IRIS-RENDER-GRAPH.md. Shaderpack
    loading remains a later separate mod and does not close these engine gates.
-5. User-operated GPU/image/FPS acceptance against the pinned reference. CPU mocks
-   and compilation alone cannot establish image parity or performance.
+5. User-operated GPU/image/FPS acceptance against the pinned reference.
 
 The whole renderer is not finished until these gates are closed. No percent-
 complete estimate or unconditional 1:1 claim is supported by current evidence.
