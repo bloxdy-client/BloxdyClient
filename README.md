@@ -12,7 +12,9 @@
 Bloxdy Client is a Windows launcher for Bloxd.io with profiles, optional mods,
 shader controls, texture selection, and a character preview. This repository
 contains the Bloxdy Client source, experimental native renderer, tests, and
-technical history. The latest published Windows release is **2.2.3**. This public source snapshot is at **2.0.0**.
+technical history. The latest published Windows installer is **2.8.4** (December 7, 2026).
+The public client source snapshot remains at **2.0.0**; website documentation is current through December 11, 2026.
+Local builds **2.8.5–2.8.9** are unpublished WASM development builds.
 
 **[Download the Windows installer](https://github.com/bloxdy-client/BloxdyClient/releases/latest/download/BloxdyClient-Installer-x64.exe)**
 
@@ -32,7 +34,7 @@ the launcher. Update downloads pause while a game or account window is open.
 - Character preview uses the player's actual 3D model and textures after a
   player-initiated game join.
 - The standard client includes Zoomer, Grassify, No Ads, Factory Buffer Reuse,
-  Litematica, and shader controls. Profiles retain their individual settings.
+  Litematica, Render Maxing, and shader controls. Profiles retain their individual settings.
 - Crash reports remain local until you explicitly submit one from the launcher.
 
 The separate experimental renderer sources are retained for future development;
@@ -104,7 +106,10 @@ The public CPU checks do not start the client or sign into a game account.
 Client visuals, input behavior, installation, and real automatic-update acceptance
 remain user-run checks. The delivered 2.2.3 package passed 970 local pure checks and a 392-file
 package comparison; this is separate from the reproducible public suite.
-The public source snapshot has not yet been synchronized with that binary release.
+The public client source snapshot has not been synchronized with that binary release.
+
+The [version history source](website/src/versions.json) contains 226 entries through 2.8.9, with unpublished builds labeled separately from public releases.
+Website files are prepared for manual publication at the [official website](https://rsfire.bloxdyclient.workers.dev); updating this repository does not deploy Cloudflare.
 
 The repository also contains interactive bridge tests. Those are separate
 from the public checks above. Contributors and automation must follow the

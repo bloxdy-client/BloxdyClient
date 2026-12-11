@@ -1,0 +1,2700 @@
+[
+  {
+    "version": "2.8.9",
+    "date": "2026-12-10",
+    "note": "Local development build — not published. Mod compatibility is incomplete.",
+    "status": "development",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Extended native WASM sky, cloud, world, lighting, bloom, schematic, grass and distant-terrain integration.",
+      "Connected block resource metadata and native liquid optics and splash inputs."
+    ],
+    "issues": [
+      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+    ]
+  },
+  {
+    "version": "2.8.8",
+    "date": "2026-12-10",
+    "note": "Local development build — not published. Mod compatibility is incomplete.",
+    "status": "development",
+    "latest": false,
+    "fixed": [
+      "Updated native game lifecycle and camera discovery."
+    ],
+    "added": [
+      "Added a bounded shader-source snapshot to user-triggered F9 diagnostics."
+    ],
+    "issues": [
+      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+    ]
+  },
+  {
+    "version": "2.8.7",
+    "date": "2026-12-08",
+    "note": "Local development build — not published. Mod compatibility is incomplete.",
+    "status": "development",
+    "latest": false,
+    "fixed": [
+      "Removed permanent graphics capture from normal play and reduced redundant graphics work."
+    ],
+    "added": [
+      "Expanded native WASM shadow uploads and camera/chunk discovery."
+    ],
+    "issues": [
+      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+    ]
+  },
+  {
+    "version": "2.8.6",
+    "date": "2026-12-08",
+    "note": "Local development build — not published. Mod compatibility is incomplete.",
+    "status": "development",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Started native WASM camera, duplicate-upload and shadow-control integration."
+    ],
+    "issues": [
+      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+    ]
+  },
+  {
+    "version": "2.8.5",
+    "date": "2026-12-08",
+    "note": "Local development build — not published. Mod compatibility is incomplete.",
+    "status": "development",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added local diagnostics for Bloxd’s WASM graphics path."
+    ],
+    "issues": [
+      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+    ]
+  },
+  {
+    "version": "2.8.4",
+    "date": "2026-12-07",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": true,
+    "fixed": [
+      "Repaired recursive cosmetics discovery associated with hanging on Bloxd’s loading screen."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.8.3",
+    "date": "2026-12-07",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Refined the cape picker and character preview integration.",
+      "Addressed retained model lighting and flickering leaf shadows."
+    ],
+    "added": [],
+    "issues": [
+      "The cosmetics presence service was unavailable; other-client cosmetics remain unavailable.",
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.8.2",
+    "date": "2026-12-06",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Addressed model lighting transitions, leaf seams and repeated water reflection work."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.8.1",
+    "date": "2026-12-06",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Refined cape switching, badge placement and cape texture quality."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.8.0",
+    "date": "2026-12-06",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Restricted the Bloxdy cape picker to Player → Cape and preserved its selection."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.9",
+    "date": "2026-12-06",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Corrected nametag spacing and added cape selection to the character menu."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.8",
+    "date": "2026-12-06",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added the white Bloxdy cape and logo nametag badge."
+    ],
+    "issues": [
+      "Cross-client cosmetics require a working presence service.",
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.7",
+    "date": "2026-12-05",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Adapted Render Maxing to a newer Bloxd build and expanded terrain requests in multiple directions."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.6",
+    "date": "2026-12-04",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Updated shader validation and distant terrain depth handling.",
+      "Adjusted terrain loading order to fill nearby gaps before extending farther away."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.5",
+    "date": "2026-12-03",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Repaired shader input bindings associated with a reported freeze when joining games."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.4",
+    "date": "2026-12-03",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Started distant terrain loading from the active world seed and preserved scanning across camera turns."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.3",
+    "date": "2026-12-03",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Adapted Render Maxing to updated Bloxd world and renderer discovery."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.2",
+    "date": "2026-12-03",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Removed artificial distant-terrain faces at unknown chunk boundaries.",
+      "Updated character and worn-skin synchronization after joining a world."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.1",
+    "date": "2026-12-03",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Corrected distant terrain depth and removed fixed drawing and cache limits."
+    ],
+    "added": [
+      "Connected supported worlds to Bloxd’s terrain generation worker."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.7.0",
+    "date": "2026-12-03",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added Render Maxing with separate real and distant chunk distances and four detail levels."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.6.9",
+    "date": "2026-12-03",
+    "note": "Local development build — not published. Mod compatibility is incomplete.",
+    "status": "development",
+    "latest": false,
+    "fixed": [
+      "Repaired shader world bindings after sky refreshes and preserved water selections."
+    ],
+    "added": [],
+    "issues": [
+      "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+    ]
+  },
+  {
+    "version": "2.6.8",
+    "date": "2026-12-02",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Corrected light normalization and underwater scattering in several water presets."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.6.7",
+    "date": "2026-12-02",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Refined reflection edges and preset sun highlights."
+    ],
+    "added": [
+      "Reorganized the shader menu and moved compatibility information to Info."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.6.6",
+    "date": "2026-12-02",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Refined depth-based reflections around trees and sloped surfaces."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.6.5",
+    "date": "2026-12-01",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Adapted shader validation and model resources to changes in Bloxd."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.6.4",
+    "date": "2026-12-01",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Addressed reflection gaps, water contact edges, side waves and preset transparency."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.6.3",
+    "date": "2026-12-01",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added water adaptations of Sildur’s Enhanced Default, Complementary Reimagined, Yamashita Shimejize, Super Duper Vanilla, Oceano, Bliss, Kappa, Ebin Resurrected and Sugar Cute Shaders."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.6.2",
+    "date": "2026-12-01",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Refined Photon reflections, sun highlights and water shadow handling."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.6.1",
+    "date": "2026-11-30",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Excluded lava from the first water draw."
+    ],
+    "added": [
+      "Renamed Better Water to MC Shader Water Presets and introduced the Photon water adaptation."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.6.0",
+    "date": "2026-11-30",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Initial Minecraft water preset work, superseded by 2.6.1."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.5.9",
+    "date": "2026-11-29",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Preserved model texture data, deferred texture disposal and reduced redundant lighting uploads."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.5.8",
+    "date": "2026-11-29",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added Mouse 4 and Mouse 5 support to the existing Bloxd keybind editor."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.5.6",
+    "date": "2026-11-28",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Repaired a model-rendering exception associated with the reported game freeze."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.5.5",
+    "date": "2026-11-28",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Reworked model, player and mob lighting, equipment lights and distant shadows."
+    ],
+    "added": [
+      "Connected Grassify to world lighting and shadows."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.5.4",
+    "date": "2026-11-28",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Adjusted fullscreen presentation and background throttling.",
+      "Prepared shader resources concurrently and cached verified Workshop downloads."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.5.3",
+    "date": "2026-11-24",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Adjusted moving-leaf shadow calculations to address self-shadow artifacts."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.5.2",
+    "date": "2026-11-23",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Removed the Advanced effects editor while preserving water settings."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.5.1",
+    "date": "2026-11-23",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Repaired the water physics clock and moving-entity splash inputs."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.5.0",
+    "date": "2026-11-23",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added water geometry, reflection, foam, caustic and underwater controls."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.4.9",
+    "date": "2026-11-23",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Removed obsolete water controls and aligned mod settings with the native menu layout."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.4.8",
+    "date": "2026-11-23",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [
+      "Repaired shader menu navigation and grouped shader add-ons in the mod list."
+    ],
+    "added": [],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.4.7",
+    "date": "2026-11-23",
+    "note": "Historical changes; these notes do not indicate that mods currently work.",
+    "status": "published",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Split Shaders into the base mod, Settings Extension and Better Water, with separate saved controls."
+    ],
+    "issues": [
+      "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+    ]
+  },
+  {
+    "version": "2.4.6",
+    "date": "2026-11-23",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Adjusted terrain shadow bias to address detached contact shadows."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.4.5",
+    "date": "2026-11-23",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Preserved saved Classic water settings when joining games."
+    ],
+    "added": [
+      "Restored Classic water with Flat/Wavey, 20 sliders and four color controls alongside the advanced editor and ten presets."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.4.4",
+    "date": "2026-11-21",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Enabled mesh displacement and interactive waves for Workshop water presets.",
+      "Preserved the original sky while the shader sky is loading or fails to compile."
+    ],
+    "added": [
+      "Reduced water mesh density and cloud-cache resolution to limit rendering work."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.4.3",
+    "date": "2026-11-21",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Turning Shaders off now restores native water and suspends shader sampling, effects and shadow work.",
+      "Turning Shaders back on restores the selected settings without reloading."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.4.2",
+    "date": "2026-11-21",
+    "note": "Manual-download update; not published to the automatic update feed.",
+    "latest": false,
+    "fixed": [
+      "Unified the ten water presets and Custom in one always-visible editor.",
+      "Removed unwanted pack effects and global water-mesh wobble."
+    ],
+    "added": [
+      "Added Irregular waves and a zero-speed setting that stops wave motion."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.4.1",
+    "date": "2026-11-21",
+    "note": "Manual-download update; not published to the automatic update feed.",
+    "latest": false,
+    "fixed": [
+      "Water presets now preserve the active sky, lighting, other effects and Grassify.",
+      "Restored editable water controls and native Bloxd-style settings."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.4.0",
+    "date": "2026-11-21",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Water presets switch in the running renderer without a reload or rejoin.",
+      "The previous preset remains active while a new preset loads or if loading fails."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.3.9",
+    "date": "2026-11-21",
+    "note": "This release loads the selected original pack on reload; later releases add live switching.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added ten original Workshop water packs, verified before loading through Bloxd."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.3.8",
+    "date": "2026-11-21",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Aligned shader section headings, preset dropdowns and action buttons with Bloxd styling."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "2.3.7",
+    "date": "2026-11-21",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Water chunks fade in through transparency and use scene depth for shore foam and tint."
+    ],
+    "added": [
+      "Added underwater appearance settings to all ten water presets and grouped water interactions separately."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.3.6",
+    "date": "2026-11-20",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Removed the temporary shader comparison mode and restored the normal update channel.",
+      "Unified water geometry and lighting around the same wave function."
+    ],
+    "added": [
+      "Added Shader Studio with 198 settings across 23 groups and ten built-in presets."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.3.5",
+    "date": "2026-11-20",
+    "note": "Manual shader-comparison test build; separate from the normal release channel.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added a manual Shader Pack comparison build with 20 community packs and verified original downloads."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.3.4",
+    "date": "2026-11-19",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Applied water surface effects from the first draw and reduced chunk-scanning work."
+    ],
+    "added": [
+      "Added five water appearance presets and grouped controls while keeping Water Physics separate."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.3.3",
+    "date": "2026-11-19",
+    "note": "",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added shallow and deep water colors, shore clarity, tint depth, ripple controls, reflection tint, sun glints, foam and shallow light patterns."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.3.2",
+    "date": "2026-11-19",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Restored the water Reflection slider and corrected liquid geometry restoration when shaders are turned off.",
+      "Anchored lava waves and procedural veins to world coordinates."
+    ],
+    "added": [
+      "Added fine water ripples, sky reflections, sun glints and depth-based tint."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.3.1",
+    "date": "2026-11-18",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Reworked Cumulus, Classic Blocks and Soft Blocks clouds and reduced sky-rendering work.",
+      "Made sun and lens-flare styles more distinct."
+    ],
+    "added": [
+      "Added the Prism lens-flare style."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.3.0",
+    "date": "2026-11-18",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Reordered sky settings to Preset, Clouds, Lens Flare, Sun and Moon.",
+      "Corrected day/night selection and stopped daytime cloud shadows at night."
+    ],
+    "added": [
+      "The launcher can check for and download updates during gameplay; installation waits until the game closes."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.2.9",
+    "date": "2026-11-18",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Restored the earlier full sun disc, broad halo and highlight composition."
+    ],
+    "added": [
+      "Added Cinematic as a separate sun style and the default for configurations without a saved sun choice."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.2.8",
+    "date": "2026-11-18",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Removed the separate day/night save buttons and reused existing custom shader profiles.",
+      "Differentiated Realistic and Round suns, restored Bloxd sun/moon artwork and corrected the shader sky path.",
+      "Restored distinct lens-flare styles."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.2.7",
+    "date": "2026-11-17",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Corrected lens-flare visibility and restored distinct flare profiles.",
+      "Reworked cloud shapes, cover and wind, and corrected moon elevation and texture orientation."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.2.6",
+    "date": "2026-11-17",
+    "note": "An older all-user installation may need to be removed once through Windows Apps, which can require administrator rights.",
+    "latest": false,
+    "fixed": [
+      "Switched to a per-user installer that does not request administrator elevation."
+    ],
+    "added": [],
+    "issues": [
+      "Unsigned installers may still trigger Windows download reputation or SmartScreen warnings."
+    ]
+  },
+  {
+    "version": "2.2.5",
+    "date": "2026-11-17",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Removed the Ctrl fullscreen-warning binding while preserving crouch and F11.",
+      "Reworked cloud shapes and reduced character entrance rendering work."
+    ],
+    "added": [
+      "Added sun, moon, size and lens-flare choices, with separate saved day/night sky profiles in this release."
+    ],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.2.4",
+    "date": "2026-11-17",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Reworked volumetric Cumulus clouds and reduced horizontal banding.",
+      "Updated F11 fullscreen, Ctrl crouch and Ctrl+W handling in the game window."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.2.3",
+    "date": "2026-11-17",
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Corrected the Wave animation fallback for older saved character models.",
+      "Reduced homepage editor icon sizes while keeping their button targets."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance and performance still require in-game verification."
+    ]
+  },
+  {
+    "version": "2.2.2",
+    "date": "2026-11-17",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Reshaped Cumulus into spaced volumetric cloud banks and enlarged the daylight sun."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.2.1",
+    "date": "2026-11-17",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Kept homepage editor controls inside widgets and improved collision handling while moving elements."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.2.0",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Added persistent homepage editor controls and repaired the character wave rig."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.9",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Restored homepage editor placement under the existing content security policy."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.8",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Added launcher-wide homepage layout, size and visibility customization."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.7",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Refined launcher borders, rounding and mod catalog descriptions."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.6",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Moved quick-profile buttons above Play and refined the game-entry character sequence."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.5",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Added quick profile launches, original texture previews and a character game-entry animation."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.4",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Simplified the homepage identity and adjusted the character preview."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.3",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Restored rounded controls and button animations in the launcher."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.2",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Updated the launcher layout with a compact navigation rail."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.1",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Restored the preferred earlier shader sky, cloud colors and solar appearance."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.1.0",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Fixed a black world caused by a native shader binding mismatch."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.9",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Reworked sky and cloud rendering and addressed zoom-related frame drops."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.8",
+    "date": "2026-11-16",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Refined cloud banks, mist and the sun and lens flare."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.7",
+    "date": "2026-11-15",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Fixed missing Cumulus and Mist cloud forms in the native shader path."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.6",
+    "date": "2026-11-15",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Fixed cloud placement after high-altitude spawns."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.5",
+    "date": "2026-11-15",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Adjusted sky presets, Golden Hour colors and cloud coverage."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.4",
+    "date": "2026-11-15",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Restored block-side shadows and made memory status writes more resilient."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.3",
+    "date": "2026-11-15",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Fixed a native shader startup rejection in the light-shaft pass."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.2",
+    "date": "2026-11-15",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Repaired native shader attachment and liquid-light integration."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.1",
+    "date": "2026-11-14",
+    "note": "Date from the project release record.",
+    "latest": false,
+    "fixed": [
+      "Fixed a shader compiler error that blocked joining games."
+    ],
+    "added": [],
+    "issues": [
+      "Live appearance, performance and compatibility require in-game verification."
+    ]
+  },
+  {
+    "version": "2.0.0",
+    "date": "2026-11-13",
+    "note": "Date from the verified release record.",
+    "latest": false,
+    "fixed": [
+      "Fixed a shader startup error that prevented joining games with the shader mod enabled."
+    ],
+    "added": [],
+    "issues": [
+      "Shaders and Litematica are experimental; visuals and compatibility are still being tested."
+    ]
+  },
+  {
+    "version": "1.9.9",
+    "date": "2026-11-13",
+    "note": "Introduction date not recorded.",
+    "latest": false,
+    "fixed": [
+      "Corrected the Windows game executable description so Task Manager shows BloxdyClient."
+    ],
+    "added": [
+      "Added automatic update downloads while the launcher is idle and installation when it closes.",
+      "Existing users install this version once; future releases no longer need manual downloads."
+    ],
+    "issues": [
+      "Shaders and Litematica are experimental; visuals and compatibility are still being tested."
+    ]
+  },
+  {
+    "version": "1.9.8",
+    "date": "2026-11-13",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Connected built-in shaders to Bloxd native shadows, with separate block and entity switches, strength and distance.",
+      "Integrated water, lava, fog, entity lighting, sky effects, Grassify and schematic previews with the native renderer."
+    ],
+    "issues": [
+      "Shader visuals and mod compatibility still require in-game verification."
+    ]
+  },
+  {
+    "version": "1.9.7",
+    "date": "2026-11-12",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Changed shadow rendering and removed obsolete shadow-map controls."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.9.6",
+    "date": "2026-11-12",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added distinct block-cloud styles and refined cloud shapes and solar optics."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.9.5",
+    "date": "2026-11-12",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Addressed intermittent sky flicker when rebinding completed cloud effects."
+    ],
+    "added": [
+      "Adjusted sun size and made flare reflections smaller and softer."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.9.4",
+    "date": "2026-11-12",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Stopped ordinary solid chunks entering liquid preparation and refined clouds and glare."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.9.3",
+    "date": "2026-11-12",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Repaired missing terrain around liquid chunks and retained light-only updates."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.9.2",
+    "date": "2026-11-11",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Restored earlier sky and flare behavior and reused completed atmospheric lighting."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.9.1",
+    "date": "2026-11-11",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Restored shader and schematic integration after changes in the game."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.9.0",
+    "date": "2026-11-11",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Reduced repeated cloud-shadow work and refined solar glare and flare."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.8.9",
+    "date": "2026-11-11",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Introduced volume clouds, sunlight through cloud openings and shared cloud shadows."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.8.8",
+    "date": "2026-11-11",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Enlarged the sun and refined lens flare and cloud transmission."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.8.7",
+    "date": "2026-11-09",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Fixed identified black-sky and bloom-copy failures and retained valid camera observations."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.8.6",
+    "date": "2026-11-09",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Repaired space-sky objects, first-person shadows and liquid texture details."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.8.5",
+    "date": "2026-11-09",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Kept custom skies clear of distance fog and improved Golden Hour clouds and sunlight."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.8.4",
+    "date": "2026-11-09",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Added saved crash reports, a homepage notice, log copying and user-triggered support submission."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.8.3",
+    "date": "2026-11-09",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Repaired distorted lava geometry and retained Flat, Wavey and Off behavior."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.8.2",
+    "date": "2026-11-08",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Improved player, equipment and orbit-view shadows, and leaf-lighting updates."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.8.1",
+    "date": "2026-11-08",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Improved shadow-edge filtering and preserved sky selection without unnecessary redraws."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.8.0",
+    "date": "2026-11-08",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Restored the preceding shader behavior after the 1.7.9 regression."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.7.9",
+    "date": "2026-11-08",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Adjusted shadow sampling and solar effects."
+    ],
+    "added": [],
+    "issues": [
+      "Later reported to cause severe lag and worse shadows; these changes were reverted in 1.8.0."
+    ]
+  },
+  {
+    "version": "1.7.8",
+    "date": "2026-11-08",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [
+      "Improved shadow transitions and player shadows."
+    ],
+    "added": [
+      "Removed block and liquid reflections, retained leaf motion and simplified Bloxd lighting controls."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.7.7",
+    "date": "2026-11-08",
+    "note": "Date from the local release record.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Introduced revised cloud and liquid effects, GPU bloom and additional reflection controls."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.7.6",
+    "date": null,
+    "note": "Introduction date not recorded.",
+    "latest": false,
+    "fixed": [
+      "Preserved saved 3D characters during profile changes and initial sign-in."
+    ],
+    "added": [
+      "Added a finite character departure animation, improved profile selection and removed the character dust effect."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.7.5",
+    "date": "2026-11-06",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Placed profile details and shortcuts directly above the profile chooser with a small gap.",
+      "Simplified the memory value to GB only.",
+      "Refined dropdown spacing and selection states, replacing the small profile arrow with a menu icon."
+    ],
+    "added": [
+      "Choose from 50 profile icons and a custom icon color in profile settings.",
+      "Show your chosen icon in profile pictures, beside the Home profile name and in the profile content header.",
+      "Added subtle gold dust behind the 3D character that responds to character rotation.",
+      "The character and gold dust grow slightly on hover, with reduced-motion support."
+    ],
+    "issues": [
+      "Live layout, character effects and input still require user verification."
+    ]
+  },
+  {
+    "version": "1.7.4",
+    "date": "2026-11-05",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Moved profile information and shortcuts further down on Home.",
+      "Added gold outlines and full-row mouse and keyboard selection for profiles and accounts.",
+      "Replaced the three window-control symbols with matching centered icons."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.7.3",
+    "date": "2026-11-05",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Unified the normal mod catalog as Mods, removing EZ tags and the Premium switch.",
+      "Removed experimental Minecraft renderer selection and Minecraft shader-pack downloads from the standard client.",
+      "Matched the rounded profile chooser and Play button, strengthened the title and removed content dividers.",
+      "Added individual gold mod icons."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.7.2",
+    "date": "2026-11-05",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Moved the Bloxdy Client title to the top of the home panel.",
+      "Aligned profile details and gave Edit profile and Browse mods matching buttons."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.7.1",
+    "date": "2026-11-05",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Made dropdowns more compact and aligned menus with the complete field.",
+      "Removed the Play without mods button."
+    ],
+    "added": [
+      "Gold Bloxdy heading with selected profile details and direct edit/mod actions.",
+      "On-demand launcher RAM and CPU readings, profile memory budget, system RAM and diagnostic shortcuts."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.7.0",
+    "date": "2026-11-05",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Website-inspired black, cream and gold palette with Manrope typography and glass primary buttons.",
+      "Updated navigation, profiles, accounts, settings and mod browser."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.6.9",
+    "date": "2026-11-05",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Removed the description beneath the launcher title."
+    ],
+    "added": [
+      "Windows installation steps with screenshots at the bottom of this page."
+    ],
+    "issues": [
+      "Shaders and Litematica are currently unusable."
+    ]
+  },
+  {
+    "version": "1.6.8",
+    "date": "2026-11-05",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Each setting now has its own bordered box with the same gaps as Bloxd settings."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.6.7",
+    "date": "2026-11-05",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Switching categories clears the previous selection.",
+      "Mod settings reopen without an empty page.",
+      "Smooth wheel timing is disabled when smoothing is off.",
+      "Party Voice and its microphone access have been removed."
+    ],
+    "added": [
+      "Show percentage and multiplier separately, together, or hide both.",
+      "Adjust text size, X/Y position, and color. Uses the game font without a background.",
+      "Removed the visible-width display; added direct Windows downloads."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.6.6",
+    "date": "2026-11-04",
+    "note": "recorded change date",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Experimental Ubuntu 26.04 x64 archive."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.6.5",
+    "date": "2026-11-04",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Zoom transitions finish at the configured time, including high magnification."
+    ],
+    "added": [
+      "Adjust default/max zoom up to 100×, look speed, wheel steps, and separate in/out times.",
+      "Optional smooth wheel zoom with a 0–1 second transition."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.6.4",
+    "date": "2026-11-04",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Updated 3D character texture and armour-color synchronization. Join a world to refresh previously saved models."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.6.3",
+    "date": "2026-11-04",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Connected Zoomer to the camera used by the current Bloxd renderers."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.6.2",
+    "date": "2026-11-04",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Page-load errors show a connection screen with Retry and F5 instead of a blank window."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.6.1",
+    "date": "2026-11-04",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Zoom preserves normal field-of-view changes and resets on focus loss.",
+      "Updated character geometry capture for current game models."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.6.0",
+    "date": "2026-11-02",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Releasing V restores normal zoom; small wheel movements are recognized."
+    ],
+    "added": [
+      "Zoom magnification can reach 100×."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.5.9",
+    "date": "2026-11-02",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Zoomer: hold V, wheel magnification, look-speed and transition controls.",
+      "Factory Buffer Reuse: skips identical graphics uploads. FPS gains unmeasured."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.5.8",
+    "date": "2026-10-31",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Separated hard-shadow and smoothed-shadow variants to address shadow switching issues."
+    ],
+    "added": [],
+    "issues": [
+      "Reported severe lag with shadow smoothing disabled; live resolution unconfirmed."
+    ]
+  },
+  {
+    "version": "1.5.7",
+    "date": "2026-10-31",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Reworked shadow refresh scheduling and cache updates."
+    ],
+    "added": [],
+    "issues": [
+      "Shader lag and graphical glitches remained under investigation."
+    ]
+  },
+  {
+    "version": "1.5.6",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Account portraits center the visible head and accessories instead of transparent model areas."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.5.5",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Larger account portraits with improved head and accessory centering."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.5.4",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Account head previews retain their layout while loading and recognize accessory prefixes."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.5.3",
+    "date": "2026-10-30",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Removed automatic image-quality reduction. Reused unchanged terrain and shadow data."
+    ],
+    "added": [],
+    "issues": [
+      "Shader performance and appearance still required in-game verification."
+    ]
+  },
+  {
+    "version": "1.5.2",
+    "date": "2026-10-30",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Adaptive shader quality, later removed in 1.5.3."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.5.1",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Turning shaders off restores native effects and lighting."
+    ],
+    "added": [
+      "F9 shader diagnostics."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.5.0",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Updated shader terrain, liquid and lighting integration for current Bloxd sources."
+    ],
+    "added": [],
+    "issues": [
+      "Shaders were reported glitchy and unplayable; visible fixes remained unverified."
+    ]
+  },
+  {
+    "version": "1.4.9",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Grass contact follows one smooth deformation per player or mob and gradually recovers."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.4.8",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Grass contact takes priority over wind and reacts beneath stationary entities."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.4.7",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Smoother grass contact trails, updated player-foot positions, and improved thin-plant handling."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.4.6",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "GPU grass wind and contact animation with support for compatible thin plants."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.4.5",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Reduced grass grid patterns and corrected Realistic-style custom colors."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.4.4",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Registered custom grass with the native scene selection. Visible behavior required user verification."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.4.3",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Flat, Round and Realistic grass; density up to 1000 blades per block and adjustable wind."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.4.2",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Grass thickness, greater density, and grouped terrain tiles without a fixed total blade cap."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.4.1",
+    "date": "2026-10-29",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Grassify selects the supported WebGL2 renderer and explains when rejoining is required."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.4.0",
+    "date": "2026-10-28",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [
+      "Updated Shader and Litematica engine detection and native settings styling."
+    ],
+    "added": [],
+    "issues": [
+      "Live shader and schematic rendering remained unverified."
+    ]
+  },
+  {
+    "version": "1.3.9",
+    "date": "2026-10-28",
+    "note": "build verification date",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Experimental native renderer work on two-pass resource ownership and cleanup. Production support remained incomplete."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.3.8",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.3.7",
+    "date": "2026-10-28",
+    "note": "recorded change date",
+    "latest": false,
+    "fixed": [
+      "Handles the known English Skip AD dialog and mutes recognized ad media."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.3.6",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Grassify engine detection also recognizes engines inside the client."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.3.5",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Earlier Grassify engine and settings integration."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.3.3",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Newly installed mods activate in the selected profile."
+    ],
+    "added": [
+      "3D head portraits on account cards."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.3.2",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Windows updates refresh the icon used by existing shortcuts."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.3.1",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "New Bloxdy mascot icon across the launcher, game window and Windows installers."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.3.0",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Corrected the historical 1.2.10 version label to 1.3.0."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.2.10",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Historical label for the Grassify update subsequently delivered as 1.3.0."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.2.9",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [
+      "Grassify settings updated to match native Bloxd controls."
+    ],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "1.2.8",
+    "date": "2026-10-27",
+    "note": "recorded change date",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Optional grass with wind, color, distance, and contact controls."
+    ],
+    "issues": []
+  },
+  {
+    "version": "1.2.7",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.63",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [
+      "Experimental internal shader-loader uniform uploads. Full shaderpack compatibility remained incomplete."
+    ],
+    "issues": []
+  },
+  {
+    "version": "0.6.62",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.61",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.60",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.59",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.58",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.57",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.56",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.55",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.54",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.53",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.52",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.51",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.50",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.49",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.48",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.47",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.46",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.45",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.44",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.43",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.42",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.41",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.40",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.39",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.38",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.37",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.36",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.35",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.34",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.33",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.32",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.31",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.30",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.29",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.28",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.27",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.26",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.25",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.24",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.23",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.22",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.21",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.20",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.19",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.18",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.17",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.16",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.15",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.14",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.13",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.12",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.11",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.10",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.9",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.8",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.7",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.6",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.5",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.4",
+    "date": null,
+    "note": "",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.3",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.2",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.1",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  },
+  {
+    "version": "0.6.0",
+    "date": null,
+    "note": "Historical reference; complete release details are not verified.",
+    "latest": false,
+    "fixed": [],
+    "added": [],
+    "issues": []
+  }
+]

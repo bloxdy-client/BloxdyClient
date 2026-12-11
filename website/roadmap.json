@@ -1,61 +1,45 @@
 {
-  "planned": [
-    {
-      "id": 2,
-      "title": "Fix Shaders",
-      "status": "planned",
-      "tentative": false
-    },
-    {
-      "id": 3,
-      "title": "Fix Litematica",
-      "status": "planned",
-      "tentative": false
-    },
-    {
-      "id": 4,
-      "title": "Fix smaller issues across the client and mods",
-      "status": "planned",
-      "tentative": false
-    },
-    {
-      "id": 6,
-      "title": "Bloxd SMP mod",
-      "status": "planned",
-      "tentative": false
-    },
-    {
-      "id": 7,
-      "title": "Waypoints mod",
-      "status": "planned",
-      "tentative": false
-    },
-    {
-      "id": 9,
-      "title": "Rendering mod",
-      "status": "planned",
-      "tentative": false
-    },
-    {
-      "id": 10,
-      "title": "Text/chat features and customizable Bloxd notifications",
-      "status": "planned",
-      "tentative": false
-    },
-    {
-      "id": 11,
-      "title": "Performance update",
-      "status": "planned",
-      "tentative": true
-    }
-  ],
-  "completed": [
-    {
-      "id": 1,
-      "title": "Finish the website",
-      "status": "finished",
-      "tentative": false,
-      "completedDate": "2026-11-06"
-    }
+  "updated": "2026-11-17",
+  "intro": "Plans from the project notebook. Scope and priorities may change; no release dates are promised.",
+  "sections": [
+    { "title": "Shaders", "items": [
+      { "title": "Refine clouds, the sun and lens flare", "details": "Improve their appearance and consistency across lighting and weather." },
+      { "title": "Explore block reflections", "details": "Investigate reflections that fit the existing shader pipeline." },
+      { "title": "Expand world ambience", "details": "Explore four seasons and weather presets for rain, snow, hail and fog." },
+      { "title": "Improve water and lava", "details": "Add varied water waves and controls, more lava looks and settings, and suitable particles." },
+      { "title": "Repair lighting and reported shader bugs", "details": "Prioritize defects found during testing." }
+    ]},
+    { "title": "Litematica", "items": [
+      { "title": "Make schematics visible and reduce lag", "details": "Fix loading and rendering before adding more tools." },
+      { "title": "Repair paste mode", "details": "Restore placement that currently does not work reliably." },
+      { "title": "Improve building tools and information panel", "details": "Revisit Easy Building and its tower feature, add useful controls, and clarify the panel." },
+      { "title": "Fix issues found by testers", "details": "Use reported cases to guide further repairs." }
+    ]},
+    { "title": "Mods and customization", "items": [
+      { "title": "Rework Factory Buffer Reuse", "details": "Investigate a broader entity-buffer approach and address reported lag." },
+      { "title": "Customize notifications", "details": "Offer more controls over which notifications appear and repair the current system." },
+      { "title": "Explore a Bloxd SMP market mod", "details": "Show observed average item prices and improve market search, if reliable data is available." },
+      { "title": "Explore mining assistance", "details": "Investigate automatic mining and tool switching for suitable blocks." },
+      { "title": "Explore greater render distance", "details": "Assess feasibility and performance before implementation." },
+      { "title": "Explore waypoints", "details": "Investigate a simple way to save and find places in supported worlds." },
+      { "title": "Customize the in-game UI", "details": "Explore visibility, position and size controls for individual elements." },
+      { "title": "Explore a Minecraft-inspired Bloxd homepage", "details": "Study a familiar layout while keeping the client identity and controls clear.", "status": "considering" },
+      { "title": "Save texture and shader pack choices", "details": "Make it easier to reuse selected packs." },
+      { "title": "Improve the Bloxd coding assistant", "details": "Replace the current assistant with a faster, more capable option." },
+      { "title": "Respond to mod requests and bug reports", "details": "Consider ideas from users and testers for new and existing mods." }
+    ]},
+    { "title": "Client", "items": [
+      { "title": "Improve performance and stability", "details": "Continue measuring and fixing client and mod issues." },
+      { "title": "Explore friends and chat", "details": "Consider messaging and friend features in the launcher." },
+      { "title": "Explore a community space", "details": "Investigate social features and possible collaboration with existing communities.", "status": "considering" },
+      { "title": "Consider a donation option", "details": "Explore a voluntary way to support development without making features paid.", "status": "considering" }
+    ]},
+    { "title": "Website and community", "items": [
+      { "title": "Keep versions and release notes current", "details": "Publish verified releases and clear records of fixes, additions and known issues." },
+      { "title": "Connect the Discord community", "details": "Add a Discord link when available and share roadmap updates through a dedicated webhook once configured." },
+      { "title": "Consider a custom domain", "details": "Investigate bloxdyclient.com without changing the current official address yet.", "status": "considering" },
+      { "title": "Grow the tester community", "details": "Invite feedback and feature ideas, make the project easier to discover, and work toward a larger Discord community." },
+      { "title": "Reach more players", "details": "Explore creator outreach and other ways to share the project.", "status": "considering" }
+    ]}
   ]
 }

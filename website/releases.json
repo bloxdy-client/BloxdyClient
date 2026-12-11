@@ -1,8 +1,2732 @@
 {
-  "latest": "1.9.9",
+  "latest": "2.8.4",
   "historyComplete": false,
   "note": "Earlier history and downloads are incomplete. Grouped historical notes must not be attributed to a specific release without evidence. Null dates and downloads mean unverified or unavailable.",
   "releases": [
+    {
+      "version": "2.8.9",
+      "date": "2026-12-10",
+      "dateKind": "Local development record; not a publication date.",
+      "status": "development",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Extended native WASM sky, cloud, world, lighting, bloom, schematic, grass and distant-terrain integration.",
+              "Connected block resource metadata and native liquid optics and splash inputs."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.8.8",
+      "date": "2026-12-10",
+      "dateKind": "Local development record; not a publication date.",
+      "status": "development",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Updated native game lifecycle and camera discovery."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added a bounded shader-source snapshot to user-triggered F9 diagnostics."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.8.7",
+      "date": "2026-12-08",
+      "dateKind": "Local development record; not a publication date.",
+      "status": "development",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Removed permanent graphics capture from normal play and reduced redundant graphics work."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Expanded native WASM shadow uploads and camera/chunk discovery."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.8.6",
+      "date": "2026-12-08",
+      "dateKind": "Local development record; not a publication date.",
+      "status": "development",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Started native WASM camera, duplicate-upload and shadow-control integration."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.8.5",
+      "date": "2026-12-08",
+      "dateKind": "Local development record; not a publication date.",
+      "status": "development",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added local diagnostics for Bloxd’s WASM graphics path."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.8.4",
+      "date": "2026-12-07",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.8.4"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Repaired recursive cosmetics discovery associated with hanging on Bloxd’s loading screen."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.8.3",
+      "date": "2026-12-07",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.8.3"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Refined the cape picker and character preview integration.",
+              "Addressed retained model lighting and flickering leaf shadows."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "The cosmetics presence service was unavailable; other-client cosmetics remain unavailable.",
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.8.2",
+      "date": "2026-12-06",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.8.2"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Addressed model lighting transitions, leaf seams and repeated water reflection work."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.8.1",
+      "date": "2026-12-06",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.8.1"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Refined cape switching, badge placement and cape texture quality."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.8.0",
+      "date": "2026-12-06",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.8.0"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Restricted the Bloxdy cape picker to Player → Cape and preserved its selection."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.9",
+      "date": "2026-12-06",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.9"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Corrected nametag spacing and added cape selection to the character menu."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.8",
+      "date": "2026-12-06",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.8"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added the white Bloxdy cape and logo nametag badge."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Cross-client cosmetics require a working presence service.",
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.7",
+      "date": "2026-12-05",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.7"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Adapted Render Maxing to a newer Bloxd build and expanded terrain requests in multiple directions."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.6",
+      "date": "2026-12-04",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.6"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Updated shader validation and distant terrain depth handling.",
+              "Adjusted terrain loading order to fill nearby gaps before extending farther away."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.5",
+      "date": "2026-12-03",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.5"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Repaired shader input bindings associated with a reported freeze when joining games."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.4",
+      "date": "2026-12-03",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.4"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Started distant terrain loading from the active world seed and preserved scanning across camera turns."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.3",
+      "date": "2026-12-03",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.3"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Adapted Render Maxing to updated Bloxd world and renderer discovery."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.2",
+      "date": "2026-12-03",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.2"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Removed artificial distant-terrain faces at unknown chunk boundaries.",
+              "Updated character and worn-skin synchronization after joining a world."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.1",
+      "date": "2026-12-03",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.1"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Corrected distant terrain depth and removed fixed drawing and cache limits."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Connected supported worlds to Bloxd’s terrain generation worker."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.7.0",
+      "date": "2026-12-03",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.7.0"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added Render Maxing with separate real and distant chunk distances and four detail levels."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.9",
+      "date": "2026-12-03",
+      "dateKind": "Local development record; not a publication date.",
+      "status": "development",
+      "download": null,
+      "localInstallerAvailable": false,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Repaired shader world bindings after sky refreshes and preserved water selections."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.8",
+      "date": "2026-12-02",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.6.8"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Corrected light normalization and underwater scattering in several water presets."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.7",
+      "date": "2026-12-02",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.6.7"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Refined reflection edges and preset sun highlights."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Reorganized the shader menu and moved compatibility information to Info."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.6",
+      "date": "2026-12-02",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.6.6"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Refined depth-based reflections around trees and sloped surfaces."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.5",
+      "date": "2026-12-01",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.6.5"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Adapted shader validation and model resources to changes in Bloxd."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.4",
+      "date": "2026-12-01",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.6.4"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Addressed reflection gaps, water contact edges, side waves and preset transparency."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.3",
+      "date": "2026-12-01",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.6.3"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added water adaptations of Sildur’s Enhanced Default, Complementary Reimagined, Yamashita Shimejize, Super Duper Vanilla, Oceano, Bliss, Kappa, Ebin Resurrected and Sugar Cute Shaders."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.2",
+      "date": "2026-12-01",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.6.2"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Refined Photon reflections, sun highlights and water shadow handling."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.1",
+      "date": "2026-11-30",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.6.1"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Excluded lava from the first water draw."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Renamed Better Water to MC Shader Water Presets and introduced the Photon water adaptation."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.6.0",
+      "date": "2026-11-30",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.6.0"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Initial Minecraft water preset work, superseded by 2.6.1."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.9",
+      "date": "2026-11-29",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.5.9"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Preserved model texture data, deferred texture disposal and reduced redundant lighting uploads."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.8",
+      "date": "2026-11-29",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.5.8"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added Mouse 4 and Mouse 5 support to the existing Bloxd keybind editor."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.6",
+      "date": "2026-11-28",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.5.6"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Repaired a model-rendering exception associated with the reported game freeze."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.5",
+      "date": "2026-11-28",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.5.5"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Reworked model, player and mob lighting, equipment lights and distant shadows."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Connected Grassify to world lighting and shadows."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.4",
+      "date": "2026-11-28",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.5.4"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Adjusted fullscreen presentation and background throttling.",
+              "Prepared shader resources concurrently and cached verified Workshop downloads."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.3",
+      "date": "2026-11-24",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.5.3"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Adjusted moving-leaf shadow calculations to address self-shadow artifacts."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.2",
+      "date": "2026-11-23",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.5.2"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Removed the Advanced effects editor while preserving water settings."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.1",
+      "date": "2026-11-23",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.5.1"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Repaired the water physics clock and moving-entity splash inputs."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.5.0",
+      "date": "2026-11-23",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.5.0"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added water geometry, reflection, foam, caustic and underwater controls."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.9",
+      "date": "2026-11-23",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.4.9"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Removed obsolete water controls and aligned mod settings with the native menu layout."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.8",
+      "date": "2026-11-23",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.4.8"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Repaired shader menu navigation and grouped shader add-ons in the mod list."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.7",
+      "date": "2026-11-23",
+      "dateKind": "GitHub publication date (Europe/Zurich).",
+      "status": "published",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md",
+        "https://github.com/bloxdy-client/BloxdyClient/releases/tag/binary-2.4.7"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Split Shaders into the base mod, Settings Extension and Better Water, with separate saved controls."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.6",
+      "date": "2026-11-23",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Adjusted terrain shadow bias to address detached contact shadows."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.5",
+      "date": "2026-11-23",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Preserved saved Classic water settings when joining games."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Restored Classic water with Flat/Wavey, 20 sliders and four color controls alongside the advanced editor and ten presets."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.4",
+      "date": "2026-11-21",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Enabled mesh displacement and interactive waves for Workshop water presets.",
+              "Preserved the original sky while the shader sky is loading or fails to compile."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Reduced water mesh density and cloud-cache resolution to limit rendering work."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.3",
+      "date": "2026-11-21",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Turning Shaders off now restores native water and suspends shader sampling, effects and shadow work.",
+              "Turning Shaders back on restores the selected settings without reloading."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.2",
+      "date": "2026-11-21",
+      "dateKind": "Manual-download update; not published to the automatic update feed.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Unified the ten water presets and Custom in one always-visible editor.",
+              "Removed unwanted pack effects and global water-mesh wobble."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added Irregular waves and a zero-speed setting that stops wave motion."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.1",
+      "date": "2026-11-21",
+      "dateKind": "Manual-download update; not published to the automatic update feed.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Water presets now preserve the active sky, lighting, other effects and Grassify.",
+              "Restored editable water controls and native Bloxd-style settings."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.4.0",
+      "date": "2026-11-21",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Water presets switch in the running renderer without a reload or rejoin.",
+              "The previous preset remains active while a new preset loads or if loading fails."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.9",
+      "date": "2026-11-21",
+      "dateKind": "This release loads the selected original pack on reload; later releases add live switching.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added ten original Workshop water packs, verified before loading through Bloxd."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.8",
+      "date": "2026-11-21",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Aligned shader section headings, preset dropdowns and action buttons with Bloxd styling."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": []
+      }
+    },
+    {
+      "version": "2.3.7",
+      "date": "2026-11-21",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Water chunks fade in through transparency and use scene depth for shore foam and tint."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added underwater appearance settings to all ten water presets and grouped water interactions separately."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.6",
+      "date": "2026-11-20",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Removed the temporary shader comparison mode and restored the normal update channel.",
+              "Unified water geometry and lighting around the same wave function."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added Shader Studio with 198 settings across 23 groups and ten built-in presets."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.5",
+      "date": "2026-11-20",
+      "dateKind": "Manual shader-comparison test build; separate from the normal release channel.",
+      "download": null,
+      "localInstallerAvailable": false,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added a manual Shader Pack comparison build with 20 community packs and verified original downloads."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.4",
+      "date": "2026-11-19",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Applied water surface effects from the first draw and reduced chunk-scanning work."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added five water appearance presets and grouped controls while keeping Water Physics separate."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.3",
+      "date": "2026-11-19",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added shallow and deep water colors, shore clarity, tint depth, ripple controls, reflection tint, sun glints, foam and shallow light patterns."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.2",
+      "date": "2026-11-19",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Restored the water Reflection slider and corrected liquid geometry restoration when shaders are turned off.",
+              "Anchored lava waves and procedural veins to world coordinates."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added fine water ripples, sky reflections, sun glints and depth-based tint."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.1",
+      "date": "2026-11-18",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Reworked Cumulus, Classic Blocks and Soft Blocks clouds and reduced sky-rendering work.",
+              "Made sun and lens-flare styles more distinct."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added the Prism lens-flare style."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.3.0",
+      "date": "2026-11-18",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Reordered sky settings to Preset, Clouds, Lens Flare, Sun and Moon.",
+              "Corrected day/night selection and stopped daytime cloud shadows at night."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "The launcher can check for and download updates during gameplay; installation waits until the game closes."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.9",
+      "date": "2026-11-18",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Restored the earlier full sun disc, broad halo and highlight composition."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added Cinematic as a separate sun style and the default for configurations without a saved sun choice."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.8",
+      "date": "2026-11-18",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Removed the separate day/night save buttons and reused existing custom shader profiles.",
+              "Differentiated Realistic and Round suns, restored Bloxd sun/moon artwork and corrected the shader sky path.",
+              "Restored distinct lens-flare styles."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.7",
+      "date": "2026-11-17",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Corrected lens-flare visibility and restored distinct flare profiles.",
+              "Reworked cloud shapes, cover and wind, and corrected moon elevation and texture orientation."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.6",
+      "date": "2026-11-17",
+      "dateKind": "An older all-user installation may need to be removed once through Windows Apps, which can require administrator rights.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Switched to a per-user installer that does not request administrator elevation."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Unsigned installers may still trigger Windows download reputation or SmartScreen warnings."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.5",
+      "date": "2026-11-17",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Removed the Ctrl fullscreen-warning binding while preserving crouch and F11.",
+              "Reworked cloud shapes and reduced character entrance rendering work."
+            ]
+          }
+        ],
+        "added": [
+          {
+            "title": "",
+            "items": [
+              "Added sun, moon, size and lens-flare choices, with separate saved day/night sky profiles in this release."
+            ]
+          }
+        ],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.4",
+      "date": "2026-11-17",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Reworked volumetric Cumulus clouds and reduced horizontal banding.",
+              "Updated F11 fullscreen, Ctrl crouch and Ctrl+W handling in the game window."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.3",
+      "date": "2026-11-17",
+      "dateKind": "Date from the project release record.",
+      "download": null,
+      "localInstallerAvailable": true,
+      "evidence": [
+        "PROJECT-CONTEXT.md"
+      ],
+      "changes": {
+        "fixed": [
+          {
+            "title": "",
+            "items": [
+              "Corrected the Wave animation fallback for older saved character models.",
+              "Reduced homepage editor icon sizes while keeping their button targets."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "",
+            "items": [
+              "Live appearance and performance still require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.2",
+      "date": "2026-11-17",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.2.2/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Reshaped Cumulus into spaced volumetric cloud banks and enlarged the daylight sun."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.1",
+      "date": "2026-11-17",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.2.1/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Kept homepage editor controls inside widgets and improved collision handling while moving elements."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.2.0",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.2.0/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Added persistent homepage editor controls and repaired the character wave rig."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.9",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.9/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Restored homepage editor placement under the existing content security policy."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.8",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.8/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Added launcher-wide homepage layout, size and visibility customization."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.7",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.7/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Refined launcher borders, rounding and mod catalog descriptions."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.6",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.6/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Moved quick-profile buttons above Play and refined the game-entry character sequence."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.5",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.5/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Added quick profile launches, original texture previews and a character game-entry animation."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.4",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.4/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Simplified the homepage identity and adjusted the character preview."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.3",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.3/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Restored rounded controls and button animations in the launcher."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.2",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.2/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Updated the launcher layout with a compact navigation rail."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.1",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.1/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Restored the preferred earlier shader sky, cloud colors and solar appearance."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.1.0",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.1.0/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Fixed a black world caused by a native shader binding mismatch."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.9",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.9/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Reworked sky and cloud rendering and addressed zoom-related frame drops."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.8",
+      "date": "2026-11-16",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.8/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Refined cloud banks, mist and the sun and lens flare."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.7",
+      "date": "2026-11-15",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.7/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Fixed missing Cumulus and Mist cloud forms in the native shader path."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.6",
+      "date": "2026-11-15",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.6/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Fixed cloud placement after high-altitude spawns."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.5",
+      "date": "2026-11-15",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.5/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Adjusted sky presets, Golden Hour colors and cloud coverage."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.4",
+      "date": "2026-11-15",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.4/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Restored block-side shadows and made memory status writes more resilient."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.3",
+      "date": "2026-11-15",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.3/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Fixed a native shader startup rejection in the light-shaft pass."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.2",
+      "date": "2026-11-15",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.2/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Repaired native shader attachment and liquid-light integration."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.1",
+      "date": "2026-11-14",
+      "dateKind": "Date from the project release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.1/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Release notes",
+            "items": [
+              "Fixed a shader compiler error that blocked joining games."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Live appearance, performance and compatibility require in-game verification."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-11-13",
+      "dateKind": "Date from the verified release record.",
+      "download": "https://github.com/bloxdy-client/BloxdyClient/releases/download/binary-2.0.0/BloxdyClient-Installer-x64.exe",
+      "localInstallerAvailable": true,
+      "changes": {
+        "fixed": [
+          {
+            "title": "Fixes",
+            "items": [
+              "Fixed a shader startup error that prevented joining games with the shader mod enabled."
+            ]
+          }
+        ],
+        "added": [],
+        "bugs": [
+          {
+            "title": "Known limitations",
+            "items": [
+              "Shaders and Litematica are experimental; visuals and compatibility are still being tested."
+            ]
+          }
+        ]
+      }
+    },
     {
       "version": "1.9.9",
       "date": "2026-11-13",

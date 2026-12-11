@@ -1,14 +1,34 @@
 'use strict';
-const fs=require('fs'),path=require('path');
-// Retain the established illustrated installation guide as authored.
-require('./build-classic.cjs');const previous=fs.readFileSync(path.join(__dirname,'dist/index.html'),'utf8');
-const guide=previous.slice(previous.indexOf('<section id="how-to-install"'),previous.indexOf('</main></body>'));
-const log=require('./dev-log.json'),history=require('./releases.json'),roadmap=require('./roadmap.json'),catalog=require('../launcher/catalog/catalog.json');
+const fs=require('node:fs'),path=require('node:path');
+const root=__dirname,out=path.join(root,'dist'),src=path.join(root,'src');
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const img=p=>'data:image/png;base64,'+fs.readFileSync(path.join(__dirname,p)).toString('base64');const logo=img('../launcher/assets/bloxdy-icon.png');
-fs.copyFileSync(path.join(__dirname,'../launcher/assets/valley-v0.5.0.png'),path.join(__dirname,'dist/valley.png'));
-const features={ 'bloxd-zoomer':['Hold V and scroll to zoom up to 100×','Adjust look speed and zoom transitions','Customizable percentage / multiplier text'], 'bloxd-grassify':['Flat, Round and Realistic grass','Density, height, color and distance controls','Wind and player / mob contact bending'], 'bloxd-no-ads':['Hides recognized banner and video ads','Mutes media in recognized ad containers','Handles the known English Skip AD dialog'], 'bloxd-factory-buffer-reuse':['Skips byte-identical graphics uploads','No configuration or overlay','FPS gains remain unmeasured'], 'bloxd-litematica':['Schematic import, export and library','Placement previews, layers and materials','Selection and placement controls'], 'bloxd-visual-shader':['Shadows, water, lava and atmosphere','Lighting, bloom, colors and effects','Presets and custom shader controls']};
-const mods=catalog.items.map((m,i)=>{const broken=['bloxd-litematica','bloxd-visual-shader'].includes(m.id);return `<article class="mod card"><div class="card-top"><span class="eyebrow">${esc(m.category)}</span><span class="badge ${broken?'warning':''}">${broken?'Experimental':'Available'}</span></div><span class="mod-index">0${i+1}</span><h3>${esc(m.name.replace('Bloxd Visual Shader','Shaders').replace('Bloxd Litematica','Litematica'))}</h3><p>${esc(m.description)}</p><ul>${(features[m.id]||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${broken?'<p class="bug">Visuals and compatibility are still being tested.</p>':''}</article>`;}).join('');
-const historicalNotes=require('./release-notes.json');for(const r of history.releases){const extra=historicalNotes[r.version];if(extra)for(const k of ['fixed','added','bugs'])if(extra[k]&&!r.changes[k].length)r.changes[k]=[{title:'',items:extra[k]}];}
-const versions=history.releases.map((r,i)=>`<details class="release" data-version="${esc(r.version)}" ${i===0?'open':''}><summary><span class="release-number">${esc(r.version)} ${i===0?'<span class="badge">Latest</span>':''}</span><span class="release-date">${r.date?esc(r.date):'Date not recorded'}</span><span class="expand">+</span></summary><div class="release-body">${r.historicalReference?'<p class="muted small">Historical reference; complete release details are not verified.</p>':''}${r.dateKind?`<p class="muted small">${esc(r.dateKind)}</p>`:''}<div class="changes">${['fixed','added','bugs'].map(k=>`<div><h4>${k[0].toUpperCase()+k.slice(1)}</h4>${r.changes[k].length?r.changes[k].map(g=>`<strong>${esc(g.title)}</strong><ul>${g.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join(''):'<p class="muted">No version-specific record available.</p>'}</div>`).join('')}</div></div></details>`).join('');
-require('./build-pages.cjs')({logo,guide,mods,versions,roadmap,log,esc});
+const origin='https://rsfire.bloxdyclient.workers.dev';
+const versions=JSON.parse(fs.readFileSync(path.join(src,'versions.json'),'utf8'));
+const metadata=JSON.parse(fs.readFileSync(path.join(src,'pages.json'),'utf8'));
+const links=[['index','Home'],['about','About'],['mods','Mods'],['versions','Versions'],['roadmap','Roadmap'],['support','Support'],['download','Download']];
+const route=key=>key==='index'?'/':`/${key}/`;
+const hasNotes=r=>['fixed','added','issues'].some(k=>r[k].length);
+function renderVersions(){
+ const detailed=versions.filter(hasNotes),earlier=versions.filter(r=>!hasNotes(r));
+ return detailed.map((r,i)=>`<details class="release" data-version="${esc(r.version)}"${i===0?' open':''}><summary><span class="release-number">${esc(r.version)}${r.latest?'<span class="badge latest-badge">Latest release</span>':''}${r.status==='development'?'<span class="badge warn">Unpublished build</span>':''}</span><span class="release-date">${esc(r.date||'Date not recorded')}</span><span class="expand" aria-hidden="true">+</span></summary><div class="release-body">${r.note?`<p class="muted small">${esc(r.note)}</p>`:''}<div class="changes">${[['fixed','Fixed'],['added','Added'],['issues','Known issues']].filter(([k])=>r[k].length).map(([k,title])=>`<div><p class="label">${title}</p><ul>${r[k].map(text=>`<li>${esc(text)}</li>`).join('')}</ul></div>`).join('')}</div></div></details>`).join('')+
+ (earlier.length?`<details id="earlier-versions" class="earlier-versions"><summary>Earlier versions (${earlier.length} without notes)</summary><div class="version-chips">${earlier.map(r=>`<span class="version-chip" data-version="${esc(r.version)}">${esc(r.version)}${r.date?` <time datetime="${esc(r.date)}">${esc(r.date)}</time>`:''}</span>`).join('')}</div></details>`:'');
+}
+function layout(key,body){
+ const meta=metadata[key],url=origin+(key==='404'?'/404.html':route(key));
+ const head=fs.readFileSync(path.join(src,'head.html'),'utf8').replaceAll('{{title}}',esc(meta.title)).replaceAll('{{description}}',esc(meta.description)).replaceAll('{{url}}',esc(url)).replaceAll('{{origin}}',origin).replaceAll('{{robots}}',key==='404'?'<meta name="robots" content="noindex">':'');
+ const header=fs.readFileSync(path.join(src,'header.html'),'utf8').replace('{{navigation}}',links.map(([p,label])=>`<a href="${route(p)}"${p==='download'?' class="nav-cta"':''}${p===key?' aria-current="page"':''}>${label}</a>`).join(''));
+ const footer=fs.readFileSync(path.join(src,'footer.html'),'utf8');
+ return `<!doctype html><html lang="en"><head>${head}</head><body data-page="${key}" data-listed-version="${esc(versions[0].version)}"><a class="skip" href="#content">Skip to content</a>${header}<main id="content">${body}</main>${footer}<script src="/site.js" defer></script></body></html>\n`;
+}
+fs.mkdirSync(out,{recursive:true});
+for(const key of Object.keys(metadata)){
+ const body=fs.readFileSync(path.join(src,'pages',key+'.html'),'utf8').replace('{{versions}}',renderVersions());
+ fs.writeFileSync(path.join(out,key+'.html'),layout(key,body));
+}
+const assets=['logo.png','logo-96.png','favicon-32.png','apple-touch-icon.png','manrope-latin.woff2','Manrope-OFL.txt','home-bloxd.webp','install-1.webp','install-2.webp','install-3.webp','image-placeholder.svg'];
+for(const n of assets)fs.copyFileSync(path.join(root,'assets',n),path.join(out,n));
+for(const n of ['site.css','site.js','_headers'])fs.copyFileSync(path.join(root,n),path.join(out,n));
+fs.writeFileSync(path.join(out,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
+fs.writeFileSync(path.join(out,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${links.map(([key])=>`<url><loc>${origin+route(key)}</loc></url>`).join('')}</urlset>\n`);
+for(const n of ['valley.png','manrope.ttf','minecraft-shaders.jpg']){const file=path.join(out,n);if(fs.existsSync(file))fs.unlinkSync(file);}
+console.log(`Built seven pages + 404, ${versions.length} preserved versions → website/dist`);

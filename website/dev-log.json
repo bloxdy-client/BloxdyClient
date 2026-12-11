@@ -1,11 +1,282 @@
 {
   "release": {
-    "version": "1.9.9",
-    "date": "2026-11-13",
+    "version": "2.8.4",
+    "date": "2026-12-07",
     "file": "BloxdyClient-Installer-x64.exe",
     "url": "https://github.com/bloxdy-client/BloxdyClient/releases/latest/download/BloxdyClient-Installer-x64.exe"
   },
   "fixed": [
+    {
+      "date": "2026-12-10",
+      "version": "2.8.8",
+      "title": "Fixes",
+      "items": [
+        "Updated native game lifecycle and camera discovery."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-08",
+      "version": "2.8.7",
+      "title": "Fixes",
+      "items": [
+        "Removed permanent graphics capture from normal play and reduced redundant graphics work."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "2.8.4",
+      "title": "Fixes",
+      "items": [
+        "Repaired recursive cosmetics discovery associated with hanging on Bloxd’s loading screen."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "version": "2.8.3",
+      "title": "Fixes",
+      "items": [
+        "Refined the cape picker and character preview integration.",
+        "Addressed retained model lighting and flickering leaf shadows."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.8.2",
+      "title": "Fixes",
+      "items": [
+        "Addressed model lighting transitions, leaf seams and repeated water reflection work."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.8.1",
+      "title": "Fixes",
+      "items": [
+        "Refined cape switching, badge placement and cape texture quality."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.8.0",
+      "title": "Fixes",
+      "items": [
+        "Restricted the Bloxdy cape picker to Player → Cape and preserved its selection."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.7.9",
+      "title": "Fixes",
+      "items": [
+        "Corrected nametag spacing and added cape selection to the character menu."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "version": "2.7.7",
+      "title": "Fixes",
+      "items": [
+        "Adapted Render Maxing to a newer Bloxd build and expanded terrain requests in multiple directions."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "version": "2.7.6",
+      "title": "Fixes",
+      "items": [
+        "Updated shader validation and distant terrain depth handling.",
+        "Adjusted terrain loading order to fill nearby gaps before extending farther away."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.5",
+      "title": "Fixes",
+      "items": [
+        "Repaired shader input bindings associated with a reported freeze when joining games."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.4",
+      "title": "Fixes",
+      "items": [
+        "Started distant terrain loading from the active world seed and preserved scanning across camera turns."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.3",
+      "title": "Fixes",
+      "items": [
+        "Adapted Render Maxing to updated Bloxd world and renderer discovery."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.2",
+      "title": "Fixes",
+      "items": [
+        "Removed artificial distant-terrain faces at unknown chunk boundaries.",
+        "Updated character and worn-skin synchronization after joining a world."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.1",
+      "title": "Fixes",
+      "items": [
+        "Corrected distant terrain depth and removed fixed drawing and cache limits."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.6.9",
+      "title": "Fixes",
+      "items": [
+        "Repaired shader world bindings after sky refreshes and preserved water selections."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-02",
+      "version": "2.6.8",
+      "title": "Fixes",
+      "items": [
+        "Corrected light normalization and underwater scattering in several water presets."
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "version": "2.6.7",
+      "title": "Fixes",
+      "items": [
+        "Refined reflection edges and preset sun highlights."
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "version": "2.6.6",
+      "title": "Fixes",
+      "items": [
+        "Refined depth-based reflections around trees and sloped surfaces."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "version": "2.6.5",
+      "title": "Fixes",
+      "items": [
+        "Adapted shader validation and model resources to changes in Bloxd."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "version": "2.6.4",
+      "title": "Fixes",
+      "items": [
+        "Addressed reflection gaps, water contact edges, side waves and preset transparency."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "version": "2.6.2",
+      "title": "Fixes",
+      "items": [
+        "Refined Photon reflections, sun highlights and water shadow handling."
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "version": "2.6.1",
+      "title": "Fixes",
+      "items": [
+        "Excluded lava from the first water draw."
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "version": "2.5.9",
+      "title": "Fixes",
+      "items": [
+        "Preserved model texture data, deferred texture disposal and reduced redundant lighting uploads."
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "version": "2.5.6",
+      "title": "Fixes",
+      "items": [
+        "Repaired a model-rendering exception associated with the reported game freeze."
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "version": "2.5.5",
+      "title": "Fixes",
+      "items": [
+        "Reworked model, player and mob lighting, equipment lights and distant shadows."
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "version": "2.5.4",
+      "title": "Fixes",
+      "items": [
+        "Adjusted fullscreen presentation and background throttling.",
+        "Prepared shader resources concurrently and cached verified Workshop downloads."
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "version": "2.5.3",
+      "title": "Fixes",
+      "items": [
+        "Adjusted moving-leaf shadow calculations to address self-shadow artifacts."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.5.2",
+      "title": "Fixes",
+      "items": [
+        "Removed the Advanced effects editor while preserving water settings."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.5.1",
+      "title": "Fixes",
+      "items": [
+        "Repaired the water physics clock and moving-entity splash inputs."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.4.9",
+      "title": "Fixes",
+      "items": [
+        "Removed obsolete water controls and aligned mod settings with the native menu layout."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.4.8",
+      "title": "Fixes",
+      "items": [
+        "Repaired shader menu navigation and grouped shader add-ons in the mod list."
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "version": "2.0.0",
+      "title": "Fixes",
+      "items": [
+        "Fixed a shader startup error that prevented joining games with the shader mod enabled."
+      ]
+    },
     {
       "date": "2026-11-13",
       "version": "1.9.9",
@@ -282,6 +553,140 @@
   ],
   "added": [
     {
+      "date": "2026-12-10",
+      "version": "2.8.9",
+      "title": "Additions",
+      "items": [
+        "Extended native WASM sky, cloud, world, lighting, bloom, schematic, grass and distant-terrain integration.",
+        "Connected block resource metadata and native liquid optics and splash inputs."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-10",
+      "version": "2.8.8",
+      "title": "Additions",
+      "items": [
+        "Added a bounded shader-source snapshot to user-triggered F9 diagnostics."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-08",
+      "version": "2.8.7",
+      "title": "Additions",
+      "items": [
+        "Expanded native WASM shadow uploads and camera/chunk discovery."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-08",
+      "version": "2.8.6",
+      "title": "Additions",
+      "items": [
+        "Started native WASM camera, duplicate-upload and shadow-control integration."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-08",
+      "version": "2.8.5",
+      "title": "Additions",
+      "items": [
+        "Added local diagnostics for Bloxd’s WASM graphics path."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.7.8",
+      "title": "Additions",
+      "items": [
+        "Added the white Bloxdy cape and logo nametag badge."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.1",
+      "title": "Additions",
+      "items": [
+        "Connected supported worlds to Bloxd’s terrain generation worker."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.0",
+      "title": "Additions",
+      "items": [
+        "Added Render Maxing with separate real and distant chunk distances and four detail levels."
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "version": "2.6.7",
+      "title": "Additions",
+      "items": [
+        "Reorganized the shader menu and moved compatibility information to Info."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "version": "2.6.3",
+      "title": "Additions",
+      "items": [
+        "Added water adaptations of Sildur’s Enhanced Default, Complementary Reimagined, Yamashita Shimejize, Super Duper Vanilla, Oceano, Bliss, Kappa, Ebin Resurrected and Sugar Cute Shaders."
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "version": "2.6.1",
+      "title": "Additions",
+      "items": [
+        "Renamed Better Water to MC Shader Water Presets and introduced the Photon water adaptation."
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "version": "2.6.0",
+      "title": "Additions",
+      "items": [
+        "Initial Minecraft water preset work, superseded by 2.6.1."
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "version": "2.5.8",
+      "title": "Additions",
+      "items": [
+        "Added Mouse 4 and Mouse 5 support to the existing Bloxd keybind editor."
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "version": "2.5.5",
+      "title": "Additions",
+      "items": [
+        "Connected Grassify to world lighting and shadows."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.5.0",
+      "title": "Additions",
+      "items": [
+        "Added water geometry, reflection, foam, caustic and underwater controls."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.4.7",
+      "title": "Additions",
+      "items": [
+        "Split Shaders into the base mod, Settings Extension and Better Water, with separate saved controls."
+      ]
+    },
+    {
       "date": "2026-11-13",
       "version": "1.9.9",
       "title": "New features",
@@ -481,6 +886,357 @@
     }
   ],
   "bugs": [
+    {
+      "date": "2026-12-11",
+      "title": "All mods — in development",
+      "items": [
+        "All mods currently do not work. Compatibility fixes are in development; no completion date is confirmed."
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "version": "2.8.9",
+      "title": "Known limitations",
+      "items": [
+        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-10",
+      "version": "2.8.8",
+      "title": "Known limitations",
+      "items": [
+        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-08",
+      "version": "2.8.7",
+      "title": "Known limitations",
+      "items": [
+        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-08",
+      "version": "2.8.6",
+      "title": "Known limitations",
+      "items": [
+        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-08",
+      "version": "2.8.5",
+      "title": "Known limitations",
+      "items": [
+        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-07",
+      "version": "2.8.4",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "version": "2.8.3",
+      "title": "Known limitations",
+      "items": [
+        "The cosmetics presence service was unavailable; other-client cosmetics remain unavailable.",
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.8.2",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.8.1",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.8.0",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.7.9",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "version": "2.7.8",
+      "title": "Known limitations",
+      "items": [
+        "Cross-client cosmetics require a working presence service.",
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "version": "2.7.7",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "version": "2.7.6",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.5",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.4",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.3",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.2",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.1",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.7.0",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "version": "2.6.9",
+      "title": "Known limitations",
+      "items": [
+        "Not a complete WASM mod fix. In-game behavior and performance remain unverified."
+      ],
+      "note": "Unpublished development build."
+    },
+    {
+      "date": "2026-12-02",
+      "version": "2.6.8",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "version": "2.6.7",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "version": "2.6.6",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "version": "2.6.5",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "version": "2.6.4",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "version": "2.6.3",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "version": "2.6.2",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "version": "2.6.1",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "version": "2.6.0",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "version": "2.5.9",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "version": "2.5.8",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "version": "2.5.6",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "version": "2.5.5",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "version": "2.5.4",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "version": "2.5.3",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.5.2",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.5.1",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.5.0",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.4.9",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.4.8",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "version": "2.4.7",
+      "title": "Known limitations",
+      "items": [
+        "All mods are currently nonfunctional and in development (status updated December 11, 2026)."
+      ]
+    },
     {
       "date": "2026-11-13",
       "version": "1.9.9",

@@ -1,0 +1,34 @@
+{
+  "404": {
+    "title": "Page not found — Bloxdy Client",
+    "description": "This page could not be found. Return to Bloxdy Client or download the Windows installer."
+  },
+  "index": {
+    "title": "Bloxdy Client",
+    "description": "A desktop client for Bloxd.io with optional mods and separate profiles for your setups."
+  },
+  "about": {
+    "title": "About — Bloxdy Client",
+    "description": "Learn about Bloxdy Client, its launcher, optional mods and independent development."
+  },
+  "mods": {
+    "title": "Mods — Bloxdy Client",
+    "description": "All Bloxdy Client mods are currently not working and in development. View mod status and intended features."
+  },
+  "versions": {
+    "title": "Versions — Bloxdy Client",
+    "description": "Browse and search Bloxdy Client release notes, fixes, additions and known issues."
+  },
+  "roadmap": {
+    "title": "Roadmap — Bloxdy Client",
+    "description": "See planned improvements for Bloxdy Client, its mods, website and community."
+  },
+  "support": {
+    "title": "Support — Bloxdy Client",
+    "description": "Report a bug, ask about installation or suggest a feature for Bloxdy Client."
+  },
+  "download": {
+    "title": "Download — Bloxdy Client",
+    "description": "Download the latest published Bloxdy Client installer for Windows x64 and follow the installation guide. All mods are currently in development."
+  }
+}

@@ -1,8 +1,10 @@
 # Bloxdy Client roadmap
 
-Updated 2026-11-17. Plans from the project notebook. Scope and priorities may change; no release dates are promised.
+Updated 2026-12-11. Plans from the project notebook. Scope and priorities may change; no release dates are promised.
 
 The official website is https://rsfire.bloxdyclient.workers.dev.
+
+**Current priority:** all mods currently do not work and are in development. Restore and verify compatibility with Bloxd’s WASM graphics path before treating any mod feature as available. Local builds through 2.8.9 are unpublished; the latest published installer remains 2.8.4. No completion date is confirmed.
 
 ## Shaders
 
